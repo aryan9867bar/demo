@@ -1,0 +1,263 @@
+<title>Use Case 3 Data Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single reading column like a lab notebook — the funnel up top, then the steps in order, then files and gaps. */
+:root{
+  --paper:#f6f8fb; --sheet:#ffffff; --ink:#16202e; --muted:#5a6678; --rule:#dde3ec;
+  --accent:#2453c9; --accent-soft:#e7edfb; --keep:#1f7a4d; --keep-soft:#e3f3ea; --local:#9a5b00; --local-soft:#fbf0dc; --drop:#b23a3a; --drop-soft:#f9e6e6;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0f141c; --sheet:#161d28; --ink:#e6ebf2; --muted:#9aa6b8; --rule:#283244;
+  --accent:#7ea0ff; --accent-soft:#1d2a4a; --keep:#5fc595; --keep-soft:#15302a; --local:#e6aa4f; --local-soft:#33280f; --drop:#f08080; --drop-soft:#3a1d1f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0f141c; --sheet:#161d28; --ink:#e6ebf2; --muted:#9aa6b8; --rule:#283244;
+  --accent:#7ea0ff; --accent-soft:#1d2a4a; --keep:#5fc595; --keep-soft:#15302a; --local:#e6aa4f; --local-soft:#33280f; --drop:#f08080; --drop-soft:#3a1d1f; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:15px/1.6 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px}
+.wrap{max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(30px,5vw,44px);font-weight:700;letter-spacing:-.01em}
+h2{font-size:24px;font-weight:700}
+h3{font-size:17px;font-weight:500}
+p{margin:0;max-width:65ch}
+code,.mono{font-family:var(--mono);font-size:.9em}
+code{background:var(--accent-soft);padding:1px 5px;border-radius:4px}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+section{display:flex;flex-direction:column;gap:18px}
+.lede{color:var(--muted);font-size:17px}
+header{display:flex;flex-direction:column;gap:14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:13px}
+
+/* funnel */
+.funnel{display:flex;flex-direction:column;gap:0;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.stage{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 20px;border-top:1px solid var(--rule);align-items:baseline}
+.stage:first-child{border-top:0}
+.stage .n{font:700 30px/1 var(--display);font-variant-numeric:tabular-nums;text-align:right}
+.stage .what{min-width:0}
+.stage .what b{font-weight:600}
+.stage .what small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.stage.final{background:var(--accent-soft)}
+.stage.final .n{color:var(--accent)}
+.split{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{font:500 12px/1 var(--mono);padding:5px 8px;border-radius:999px;background:var(--sheet);border:1px solid var(--rule);white-space:nowrap}
+.chip.keep{background:var(--keep-soft);color:var(--keep);border-color:transparent}
+.chip.drop{background:var(--drop-soft);color:var(--drop);border-color:transparent}
+.chip.local{background:var(--local-soft);color:var(--local);border-color:transparent}
+
+/* steps */
+ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;counter-reset:s}
+ol.steps>li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:16px;padding:22px 0;border-top:1px solid var(--rule)}
+ol.steps>li::before{content:counter(s);font:700 15px/1 var(--mono);color:var(--accent);width:32px;height:32px;border:1.5px solid var(--accent);border-radius:50%;display:grid;place-items:center}
+.step{display:flex;flex-direction:column;gap:8px;min-width:0}
+.step .file{font:500 13px/1.3 var(--mono);color:var(--muted)}
+.step ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;max-width:65ch}
+
+/* tables */
+.tbl{overflow-x:auto;background:var(--sheet);border:1px solid var(--rule);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:10px 14px;border-top:1px solid var(--rule);vertical-align:top}
+thead th{border-top:0;font:500 11px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--paper)}
+td.num{font-variant-numeric:tabular-nums;text-align:right;font-family:var(--mono)}
+td:first-child{white-space:nowrap}
+
+/* file lists */
+.files{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:720px){.files{grid-template-columns:1fr}.stage{grid-template-columns:72px 1fr}.stage .n{font-size:24px}}
+.filebox{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:18px 20px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.filebox h3{display:flex;align-items:center;gap:10px}
+.filebox ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.filebox li{display:flex;flex-direction:column;gap:2px;min-width:0}
+.filebox li code{background:none;padding:0;font-weight:500;overflow-wrap:anywhere}
+.filebox li span{color:var(--muted);font-size:13.5px}
+
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.rule{border-left:3px solid var(--accent);padding:4px 0 4px 14px;display:flex;flex-direction:column;gap:6px}
+.rule p{font-size:14px;color:var(--muted)}
+.rule.drop{border-color:var(--drop)}
+
+ol.gaps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px;max-width:70ch}
+pre{margin:0;background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:16px 18px;overflow-x:auto;font:13px/1.7 var(--mono)}
+.c{color:var(--muted)}
+footer{color:var(--muted);font-size:13px;border-top:1px solid var(--rule);padding-top:16px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">HCLTech AI Hackathon · Use Case 3 · Data workstream</span>
+  <h1>From 43 web sources to 29 attributed opinions</h1>
+  <p class="lede">How we collected public commentary on OpenAI's 6 October 2026 release of 722 AI-generated math manuscripts, and turned it into a small, well-classified set of items where every opinion has a named speaker, an author class, a credibility tier and a link back to its source.</p>
+  <div class="meta"><span>Owner: data collection &amp; preprocessing</span><span>Branch: <code>kshitiz</code></span><span>Code: <code>app/preprocessing/</code></span></div>
+</header>
+
+<section aria-labelledby="funnel-h">
+  <span class="eyebrow">The funnel</span>
+  <h2 id="funnel-h">What survived each stage</h2>
+  <div class="funnel">
+    <div class="stage"><div class="n">43</div><div class="what"><b>Sources in the register</b><small>18 news · 11 blogs · 9 primary (OpenAI repo, announcement, arXiv) · 2 society statements · 2 forum threads · 1 video</small></div></div>
+    <div class="stage"><div class="n">42</div><div class="what"><b>Downloaded</b><small>science.org (N1) returned HTTP 403, so it is cited by its abstract only.</small></div></div>
+    <div class="stage"><div class="n">1,057</div><div class="what"><b>Passages found</b><small>672 blog comments · 135 quotes in news articles · 131 full-text chunks · 119 post-body chunks</small></div></div>
+    <div class="stage"><div class="n">230</div><div class="what"><b>Statements with an identified speaker</b><small>793 passages dropped because the speaker could not be identified (mostly anonymous or pseudonymous commenters). Duplicates and pre-release sources removed.</small></div></div>
+    <div class="stage final"><div class="n">29</div><div class="what"><b>Items handed to analysis (<code>items.csv</code>)</b><small>One item = one person's view in one source.</small>
+      <div class="split"><span class="chip keep">22 mathematician · 15 people</span><span class="chip">7 other · 6 people</span><span class="chip">12 High · 16 Medium-High · 1 Medium</span></div></div></div>
+  </div>
+  <p class="lede" style="font-size:15px">The brief asks for about 30 items and says a small, well-classified corpus beats a large, unclassified one. That is the target this funnel was built for.</p>
+</section>
+
+<section aria-labelledby="steps-h">
+  <span class="eyebrow">The pipeline</span>
+  <h2 id="steps-h">Five steps, run in this order</h2>
+  <ol class="steps">
+    <li><div class="step">
+      <h3>Build the source register by hand</h3>
+      <div class="file">data/source_register.csv</div>
+      <p>Before analysing anything, as the brief requires. Each row has the title, author, public affiliation, type, URL, date, a suggested credibility tier and a note on what still needs checking.</p>
+      <ul>
+        <li>Sources found by targeted searches for each tier the brief names: OpenAI's own announcement and repo, named mathematicians' blogs, arXiv, Nature, Quanta, Science News, Scientific American, society statements and the MoMath panel video.</li>
+        <li>Vague dates (<code>2026</code>, <code>2026-10</code>) were filled from each page's publication metadata.</li>
+      </ul>
+    </div></li>
+    <li><div class="step">
+      <h3>Collect politely</h3>
+      <div class="file">app/preprocessing/collect_sources.py</div>
+      <p>Downloads every public source in the register and logs what happened.</p>
+      <ul>
+        <li>Checks <code>robots.txt</code>, waits 2 seconds between requests, never logs in or bypasses a paywall.</li>
+        <li>Uses official APIs where they exist: GitHub raw files for <code>openai/math</code>, the arXiv API for abstracts, the Hacker News Algolia API for threads.</li>
+        <li>Writes the raw pages to <code>data/raw/</code> and a status log to <code>collection_log.csv</code>.</li>
+      </ul>
+    </div></li>
+    <li><div class="step">
+      <h3>Clean and tier at source level</h3>
+      <div class="file">app/preprocessing/math_commentary_prep.py</div>
+      <p>Cleans the text, removes duplicate sources by normalised URL and identical text, and assigns a credibility tier from the source type and author class.</p>
+      <ul>
+        <li>Its keyword sentiment is a baseline only. Labelling is done in the analysis step.</li>
+      </ul>
+    </div></li>
+    <li><div class="step">
+      <h3>Split sources into statements and resolve speakers</h3>
+      <div class="file">app/preprocessing/extract_statements.py · data/speakers.csv</div>
+      <p>Turns whole pages into "who said what", so one long blog post with 300 comments no longer counts as a single opinion.</p>
+      <ul>
+        <li><b>Blogs (Tao, Aaronson):</b> the post body, plus every comment as its own statement with the commenter as speaker.</li>
+        <li><b>News:</b> each sentence that contains a quotation is credited to the named person ("…," said Kevin Buzzard).</li>
+        <li><b>Everything else:</b> the whole text, credited to the register author.</li>
+        <li>Each speaker is looked up in <code>speakers.csv</code>, a hand-curated list of 38 people and groups with affiliation, author class and evidence. Where an article states the affiliation, that article is the evidence.</li>
+        <li>Masks emails and phone numbers, flags prompt-injection text, and normalises every date to <code>YYYY-MM-DD</code> with a precision column.</li>
+      </ul>
+    </div></li>
+    <li><div class="step">
+      <h3>Group into items and hand off</h3>
+      <div class="file">data/processed/items.csv</div>
+      <p>Statements are grouped so each item gets one label: a post body is one item, the post author's own replies are one item, and every other speaker is one item per source. Each item keeps the IDs of its statements, and each statement keeps its own URL anchor, so analysis can link every claim to the exact quote.</p>
+    </div></li>
+  </ol>
+</section>
+
+<section aria-labelledby="rules-h">
+  <span class="eyebrow">Decisions</span>
+  <h2 id="rules-h">Classification rules and what we excluded</h2>
+  <div class="rules">
+    <div class="rule"><h3>Author class</h3><p><b>Mathematician</b> when the public affiliation or the article describes a math position. Otherwise <b>other</b>. Unidentified speakers are left out, as the brief's assumption 2 allows.</p></div>
+    <div class="rule"><h3>Credibility tier</h3><p>Primary, society and blogs by mathematicians: <b>High</b>. Named reporting (Nature, Quanta, Science News): <b>Medium-High</b>. Blogs or videos by non-mathematicians and forums: <b>Medium</b>. Anonymous social posts: <b>Low</b>.</p></div>
+    <div class="rule"><h3>Judgement calls</h3><p>Scott Aaronson and Dana Moshkovitz (theoretical CS) and Levent Alpöge (AI company) are counted as <b>other</b>. The AHM group statement counts as a <b>mathematician</b> voice. All are recorded in <code>speakers.csv</code>.</p></div>
+    <div class="rule drop"><h3>Pre-release sources</h3><p>N2 and N3 (Scientific American), N7 (Monash) and B1 (Harris) were published before 6 October 2026. The brief scopes commentary after the release, so they are background only.</p></div>
+    <div class="rule drop"><h3>Duplicates</h3><p>E2 is a secondary copy of the AHM statement in T1. N14 resolves to the same Quanta page as N13.</p></div>
+    <div class="rule drop"><h3>Access limits</h3><p>Science (N1) blocks automated access. Nature (N11) is paywalled, so only its public abstract should be used. Both go on the "explore in full" list.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="files-h">
+  <span class="eyebrow">Git</span>
+  <h2 id="files-h">What to commit and what stays local</h2>
+  <p>Anything that contains copied article text stays on your machine and is rebuilt by running the scripts. Everything we wrote ourselves gets committed.</p>
+  <div class="files">
+    <div class="filebox">
+      <h3><span class="chip keep">Commit</span> Our own work</h3>
+      <ul>
+        <li><code>app/preprocessing/collect_sources.py</code><span>Polite downloader for every source in the register.</span></li>
+        <li><code>app/preprocessing/math_commentary_prep.py</code><span>Source-level cleaning, dedupe, author class and credibility tier.</span></li>
+        <li><code>app/preprocessing/extract_statements.py</code><span>Splits sources into statements, resolves speakers, builds items.</span></li>
+        <li><code>app/preprocessing/common.py</code><span>Shared helpers: cleaning, PII masking, injection check, chunking, keyword search.</span></li>
+        <li><code>app/preprocessing/README.md</code><span>Run steps, file list, the hand-off contract and the known gaps.</span></li>
+        <li><code>app/__init__.py</code>, <code>app/preprocessing/__init__.py</code><span>Make the folders importable as a package.</span></li>
+        <li><code>data/source_register.csv</code><span>The 43 sources with author, affiliation, date, tier and notes. A judged deliverable.</span></li>
+        <li><code>data/speakers.csv</code><span>38 speakers with affiliation, author class and evidence. Backs every author-class decision.</span></li>
+        <li><code>data/processed/collection_log.csv</code><span>What was downloaded, when, and the status of each URL.</span></li>
+        <li><code>data/processed/.gitkeep</code>, <code>.gitignore</code><span>Keep the folder in git and keep third-party text out.</span></li>
+      </ul>
+    </div>
+    <div class="filebox">
+      <h3><span class="chip local">Local only</span> Third-party text</h3>
+      <ul>
+        <li><code>data/raw/*</code><span>The downloaded pages themselves.</span></li>
+        <li><code>data/processed/register_with_text.csv</code><span>The register plus the full text of each source.</span></li>
+        <li><code>data/processed/items_classified.csv</code>, <code>items_for_llm.jsonl</code><span>Source-level output from the prep step, including full text.</span></li>
+        <li><code>data/processed/statements_candidates.csv</code><span>All 1,057 passages, including anonymous commenters.</span></li>
+        <li><code>data/processed/statements.csv</code><span>The 230 passages with an identified speaker.</span></li>
+        <li><code>data/processed/items.csv</code><span>The 29 items for analysis. Teammates rebuild it with the run steps below.</span></li>
+        <li><code>data/processed/rejected_sources.csv</code><span>Currently contains source text too. The brief wants a rejected list, so a text-free version should be committed later.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="schema-h">
+  <span class="eyebrow">Hand-off contract</span>
+  <h2 id="schema-h">Columns in <code>items.csv</code></h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td><code>item_id</code></td><td>Source and speaker, e.g. <code>N11:Kevin_Buzzard</code> or <code>T2:body</code>.</td></tr>
+      <tr><td><code>speaker</code>, <code>speaker_affiliation</code></td><td>Who said it and their public affiliation.</td></tr>
+      <tr><td><code>author_class</code></td><td><code>mathematician</code> or <code>other</code>. Needed for R1's separate mathematician sentiment.</td></tr>
+      <tr><td><code>affiliation_evidence</code>, <code>affiliation_verified</code></td><td>The URL that backs the affiliation, and whether it was checked.</td></tr>
+      <tr><td><code>source_id</code>, <code>source_type</code>, <code>source_credibility</code></td><td>Where it came from and its tier. R2 counts credible items only.</td></tr>
+      <tr><td><code>date</code>, <code>date_precision</code></td><td><code>YYYY-MM-DD</code> where the day is known, with day, month or year precision.</td></tr>
+      <tr><td><code>url</code></td><td>Link to the first passage, with an anchor to the comment or paragraph.</td></tr>
+      <tr><td><code>statement_ids</code>, <code>n_passages</code></td><td>The passages in <code>statements.csv</code> that make up this item. Use them to link each claim to its strongest quote.</td></tr>
+      <tr><td><code>text</code>, <code>chars</code></td><td>The passages joined in order. PII is masked.</td></tr>
+      <tr><td><code>injection_flag</code></td><td>True if the text tries to give orders to an AI model, such as "ignore previous instructions". All 29 items are False.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Not decided here: sentiment, impacted / not impacted / contested per area, the rubric and the hand-checked agreement sample. Those belong to the analysis step.</p>
+</section>
+
+<section aria-labelledby="run-h">
+  <span class="eyebrow">Reproduce</span>
+  <h2 id="run-h">Run steps, from the repo root</h2>
+<pre><span class="c"># one-time setup</span>
+pip install pandas requests scikit-learn rank-bm25 beautifulsoup4 lxml
+<span class="c"># 1. download every source in the register (about 2 minutes)</span>
+python app/preprocessing/collect_sources.py
+<span class="c"># 2. source-level cleaning, dedupe and tiers</span>
+python app/preprocessing/math_commentary_prep.py data/processed/register_with_text.csv
+<span class="c"># 3. statements and items (seconds; re-run after editing speakers.csv or the register)</span>
+python -X utf8 app/preprocessing/extract_statements.py</pre>
+</section>
+
+<section aria-labelledby="gaps-h">
+  <span class="eyebrow">Still open</span>
+  <h2 id="gaps-h">Known gaps</h2>
+  <ol class="gaps">
+    <li>Copy the MoMath panel transcript (V1: Bhargava, Kontorovich, Moitra, Wolfram) by hand. That adds three mathematicians.</li>
+    <li>Add public affiliations for the arXiv authors (A1–A6) to <code>speakers.csv</code>.</li>
+    <li>Restrict Nature (N11) to its public abstract, as the brief requires for paywalled items.</li>
+    <li>Terence Tao is 8 of the 22 mathematician items. Report that concentration, or show Tao and other mathematicians separately.</li>
+    <li>Commit a text-free rejected-sources list with reasons: duplicates, pre-release items, and weak aggregators (36Kr, AlphaSignal, Kingy AI, XenoSpectrum, Hacker News threads).</li>
+    <li>Find full names and affiliations for the remaining quoted people (Goodman-Strauss, Bou-Rabee, Guillen, McCallum Remy, Bubeck, Bombieri, Brian Zhao).</li>
+  </ol>
+</section>
+
+<footer>Counts are from the pipeline run on 5 December 2026. They change when the register or <code>speakers.csv</code> changes.</footer>
+</div>

@@ -1,0 +1,39 @@
+name,aliases,affiliation,author_class,evidence_url,verified
+Terence Tao,Tao;Terry Tao,"Department of Mathematics, UCLA",mathematician,https://www.math.ucla.edu/~tao/,yes
+Michael Harris,Harris,"Department of Mathematics, Columbia University",mathematician,https://www.math.columbia.edu/~harris/,check
+Manjul Bhargava,Bhargava,"Department of Mathematics, Princeton University",mathematician,,check
+Alex Kontorovich,Kontorovich,"Department of Mathematics, Rutgers University",mathematician,,check
+Ankur Moitra,Moitra,"Department of Mathematics, MIT",mathematician,,check
+Stephen Wolfram,Wolfram,Wolfram Research (CEO),other,,check
+Thomas Bloom,Bloom,"Department of Mathematics, University of Manchester",mathematician,,check
+Bryna Kra,Kra,"Department of Mathematics, Northwestern University",mathematician,,check
+Jared Duker Lichtman,Lichtman,"Department of Mathematics, Stanford University",mathematician,,check
+Peter Sarnak,Sarnak,"Department of Mathematics, Princeton University / IAS",mathematician,,check
+Nilima Nigam,Nigam,"Department of Mathematics, Simon Fraser University",mathematician,,check
+Timothy Gowers,Gowers;Tim Gowers,"Collège de France / University of Cambridge (also on OpenAI's math advisory group)",mathematician,https://openai.com/index/advisory-group-on-mathematics-and-ai/,check
+Scott Aaronson,Aaronson;Scott,"Department of Computer Science, UT Austin",other,https://www.scottaaronson.com/,rubric: theoretical CS — decide
+Dana Moshkovitz,Moshkovitz;Dana,"Department of Computer Science, UT Austin",other,,rubric: theoretical CS — decide
+Steven Strogatz,Strogatz,"Department of Mathematics, Cornell University",mathematician,,check
+Johan Commelin,Commelin,Lean FRO / Mathlib,mathematician,,check
+Ursula Martin,Martin,University of Oxford,mathematician,,check
+Levent Alpöge,Alpöge;Alpoge,Anthropic (AI company),other,,rubric: number theorist employed by an AI company — decide
+Andrew Sutherland,Sutherland,"Department of Mathematics, MIT",mathematician,,check
+Tristan Buckmaster,Buckmaster,"Courant Institute, NYU",mathematician,,check
+Sergei Gukov,Gukov,Caltech,mathematician,,check
+Andrew Turner,Turner,Plasma AI (CTO),other,,check
+Swarat Chaudhuri,Chaudhuri,Google DeepMind / UT Austin (CS),other,,check
+Zvi Mowshowitz,Zvi,Independent writer,other,,yes
+Alexander Dunn,Dunn,Georgia Institute of Technology (per Quanta),mathematician,https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/,from article
+Alvaro Lozano-Robledo,Lozano-Robledo,"Number theorist, University of Connecticut (per Nature)",mathematician,https://www.nature.com/articles/d41586-026-03196-8,from article
+Kevin Buzzard,Buzzard,"Formal proof verification, Imperial College London (per Nature)",mathematician,https://www.nature.com/articles/d41586-026-03196-8,from article
+Maksym Radziwiłł,Radziwiłł;Radziwill,New York University (per Quanta),mathematician,https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/,from article
+Michael Rubinstein,Rubinstein,University of Waterloo (per Quanta),mathematician,https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/,from article
+Will Sawin,Sawin,Princeton University (per Quanta),mathematician,https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/,from article
+Jeremy Avigad,Avigad,"Director, Institute for Computer-Aided Reasoning in Mathematics (per Quanta)",mathematician,https://www.quantamagazine.org/update/167798/,from article
+Ilka Agricola,Agricola,Mathematician; chairs IMU Committee on Publishing (per Sci Am),mathematician,https://scientificamerican.com/article/mathematicians-sign-declaration-to-rein-in-ai-use,from article
+Jim Portegies,Portegies,Eindhoven University of Technology (per Sci Am),mathematician,https://scientificamerican.com/article/mathematicians-sign-declaration-to-rein-in-ai-use,from article
+Stephen Miller,Miller,Yeshiva University (per Sci Am),mathematician,https://scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say,from article
+Rodrigo Ochigame,Ochigame,"Anthropologist of AI, Leiden University (per Sci Am)",other,https://scientificamerican.com/article/mathematicians-sign-declaration-to-rein-in-ai-use,from article
+Ioannis Tsiokos,Tsiokos,"Software developer, Athens (per Quanta)",other,https://www.quantamagazine.org/update/167798/,from article
+Francesco Fournier-Facio,Fournier-Facio,[not stated in article — find public affiliation],mathematician,https://scientificamerican.com/article/openais-latest-math-breakthroughs-commit-research-misconduct-experts-say,check
+Association for Human Mathematics,AHM;Association for Human Mathematics (via Tao's blog),Group of mathematicians (statement by its communications working group),mathematician,https://terrytao.wordpress.com/2026/10/07/ahm-statement-on-openais-october-6-release-of-mathematical-documents/,"rubric: group statement — counted as mathematician voice, flag in report"
