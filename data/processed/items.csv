@@ -1,0 +1,994 @@
+"item_id","source_id","source_type","source_credibility","speaker","speaker_affiliation","author_class","affiliation_evidence","affiliation_verified","date","date_precision","url","n_passages","statement_ids","text","injection_flag","chars"
+"T1:body","T1","society","High","Association for Human Mathematics","Group of mathematicians (statement by its communications working group)","mathematician","https://terrytao.wordpress.com/2026/10/07/ahm-statement-on-openais-october-6-release-of-mathematical-documents/","rubric: group statement — counted as mathematician voice, flag in report","2026-10-07","day","https://terrytao.wordpress.com/2026/10/07/ahm-statement-on-openais-october-6-release-of-mathematical-documents/#body-0",2,"T1-000;T1-001","7 October, 2026 in guest blog , opinion | Tags: AI , Association for Human Mathematics | by Terence Tao
+[This is a guest post by the Association for Human Mathematics , reposted from their statements page . This blog post was initially written in a different file format and converted using AI. — T.]
+Yesterday, on October 6th, 2026, OpenAI — which is currently defending lawsuits against accusations of illegal plagiarism, copyright infringement, and trademark dilution — released a repository of manuscripts purporting to contain solutions to a number of high-profile problems in mathematics.
+Mathematicians did not ask for this work to be done. The Advisory Group on Mathematics and Artificial Intelligence, from whom OpenAI has claimed to derive its legitimacy, opened their initial advisory statement by saying that frontier AI corporations should not test advanced mathematical problems on internal models. In ignoring the central premise of the Advisory Group’s position, OpenAI has indicated total disregard for the norms of scientific research — norms that guarantee that mathematics remains trustworthy, ethically researched, and in the public interest.
+
+Mathematicians have a particular vision of progress that is informed by history and field-specific considerations. We reject OpenAI’s assertion that this release advances our subject, and we urge mathematicians and the public to view the value of this publication model with due skepticism.
+Releasing over 700 files at once is not a demonstration of scholarship, but a demonstration of power. We urge mathematicians to discontinue their work with OpenAI and to return to a vision of science that centers human understanding.
+Association for Human Mathematics Communications Working Group
+Print (Opens in new window) Print
+Email a link to a friend (Opens in new window) Email
+More
+Share on WhatsApp (Opens in new window) WhatsApp
+Share on Bluesky (Opens in new window) Bluesky
+Share on Nextdoor (Opens in new window) Nextdoor
+Share on Threads (Opens in new window) Threads
+Share on Tumblr (Opens in new window) Tumblr
+Share on Telegram (Opens in new window) Telegram
+Share on LinkedIn (Opens in new window) LinkedIn
+Share on X (Opens in new window) X
+Share on Facebook (Opens in new window) Facebook
+Share on Reddit (Opens in new window) Reddit
+Share on Mastodon (Opens in new window) Mastodon",False,2357
+"T2:body","T2","blog","High","Terence Tao","Department of Mathematics, UCLA","mathematician","https://www.math.ucla.edu/~tao/","yes","2026-10-18","day","https://terrytao.wordpress.com/2026/10/18/will-it-be-a-golden-age-or-a-dark-age-for-mathematics-and-science/#body-0",26,"T2-000;T2-001;T2-002;T2-003;T2-004;T2-005;T2-006;T2-007;T2-008;T2-009;T2-010;T2-011;T2-012;T2-013;T2-014;T2-015;T2-016;T2-017;T2-018;T2-019;T2-020;T2-021;T2-022;T2-023;T2-024;T2-025","18 October, 2026 in guest blog , math.HO , opinion | Tags: AI , Francesco Maggi | by Terence Tao
+[This is a guest post by Francesco Maggi . This blog post was initially written in a different file format and converted using AI. — T.]
+Large language models (LLMs) and the research systems built around them (and commonly known as “artificial intelligence”) have demonstrated remarkable abilities in generating mathematical proofs. While the quality and limits of these tools remain incompletely understood, their potential for accelerating discovery and enabling extraordinary advances in mathematics and, more broadly, across science and technology seems clear.
+
+Seizing on that potential will require the careful integration of LLMs into the various STEM ecosystems, with the priorities of empowering a new generation of scientists, developing new STEM expertise, and preserving an open, collaborative, and intellectually independent scientific enterprise: that is the “golden age” scenario in the title. In the “dark age” scenario, scientific and technological output would still increase spectacularly in the short term, but, at the same time, independent human scientific activity would progressively weaken, the production of new knowledge becoming increasingly concentrated in a small number of hands, who become increasingly incapable of understanding the knowledge produced. The real darkness here would be knowledge becoming alien to human understanding.
+Reality will likely combine these scenarios. In eight points, I will examine the choices shaping that outcome, moving from mathematics to science more broadly, and closing with actionable proposals.
+(1) The technological breakthrough is real! But…
+
+To state the obvious, LLMs have become powerful research tools. Recent LLM-generated proofs, like the construction of a finite-time blow-up solution to the Navier–Stokes equations with a forcing term, or the proposed proof of the quasi-Riemann Hypothesis, deserve the utmost attention from mathematicians. Assessing their significance will require continuous independent scrutiny, interpretation, and assimilation by the mathematical community.
+
+LLMs seem most at home when writing proofs in Lean. (Lean is a proof assistant that allows computers to check whether a formal argument establishes a stated claim under specified definitions and axioms.) For those hard theorems where we really want LLMs to help us, these Lean proofs are extremely long, like hundreds of thousands of lines of code long. A seemingly emergent trend is that the longer the Lean version of a proof, the messier and less faithful its machine-generated “natural language” translation seems to be. We don’t understand why LLMs seem so bad at doing this kind of translation, but, as of today, they seem to really struggle with that task. So, for the really important problems, LLMs can give us correct Lean proofs that we cannot directly read, and messy natural language translations that are so complex as to require intensive study by mathematicians before they can lead to human understanding. Although this specific problem translation problem may change in the future, it leads us directly to the fundamental question:
+Without human understanding, why do we care about studying mathematics, or even obtaining proofs, beyond benchmarking LLMs?
+
+Mathematics is a very peculiar human artifact. It seems to have deep biological roots in how humans cognize. We identify (people, animals, objects); therefore, we count, we have numbers. We seem to have innate concepts of space and time, and we quantify and measure them with numbers. Some basic forms of arithmetic and geometry seem to almost be innate to humans. Different civilizations have built different kinds of mathematics, and even during the most recent history of mathematics, the very notion of the domain of mathematical inquiry has expanded drastically, sometimes even accidentally.
+(We may even be in a situation where there is a mathematics of humans and a mathematics of LLMs. This is maybe true not only at a linguistic level, but also in a deeper sense, although it is just too early to say.)
+
+I therefore disagree with claims that mathematics is over because machines can prove theorems. Without humans who understand mathematics, there is, quite literally, no human mathematics—a fundamental part of human culture. If we agree that we should not abandon mathematics because poorly understood machines bruise our anthropocentric vision of it, then society will need more mathematicians, not fewer. Like… a lot more.
+(2) Healthy scientific skepticism and the limits of LLMs’ creativity.
+
+Given the extraordinary results obtained by LLMs in mathematics, there is now considerable excitement concerning future capabilities and, at times, I think a lack of cool-headedness that does not do justice to the scientific method. Extraordinary performance should be received as a phenomenon to study, not as evidence for speculative conclusions about intelligence, creativity, or even consciousness. The latter are among the hardest legitimate subjects of scientific inquiry. They should be approached with explicit definitions, testable hypotheses, and empirical evidence. The same goes for the sweeping predictions about inevitable social transformations that inevitably follow the amazement generated by observed capabilities. We seem to forget too easily that the social consequences of these technologies will not be solely determined by their capabilities, but, most importantly, by the choices we will make on how these capabilities are developed and integrated into existing institutions. There are no inevitable outcomes, but there is a sore need for scientific and political leadership.
+
+What do we know today about the mathematical abilities of LLMs? Theoretical and empirical insights both support the conclusion that LLMs are extraordinary at recombining existing intellectual structures and discovering unobserved connections among distant parts of the scientific literature. What is more, LLMs do this at a scale that is inaccessible to individual researchers. Whether their uncanny effectiveness at proving theorems can be entirely explained as hyper-sophisticated linguistic recombination, or whether it involves other forms of synthetic reasoning that are yet to be described and understood, is today an open scientific question.
+
+One point that seems particularly hard to decide, given that commercial developers are not (cannot be) transparent on the working of their models is the relation between LLMs’ performance on a problem and the richness of the related mathematical literature. For example, both the Navier-Stokes equations and the Riemann Hypothesis are the subject of a vast literature created by hundreds of the most brilliant mathematicians. There may be something here. After all, when OpenAI published their “Tuesday October 6, 2026, Drop”, they mentioned having tried 4000 problems, reporting success for some hundreds of them (as counted after “aggregation” and “selection”). The language used there is a bit vague, but it still seems to imply the existence of a potentially large group of problems on which the frontier LLM failed to find solutions: from a scientific viewpoint, it would be very interesting to know what these problems were. Maybe those problems are more interesting than NS and RH? Or is the ground around them less fertile for LLMs to come help? These are important questions for humans who want to advance mathematical progress: how do we put LLMs in the best position to help?
+
+(3) Mathematization.
+Mathematicians seem substantially agreed that some human mathematical functions are not reducible to theorem proving. A particularly important one is mathematization:
+The act of inventing the very mathematical language through which reality (including mathematical structures themselves) becomes quantitatively and rationally intelligible.
+Newton, Fourier, Riemann, Einstein, Shannon, Grothendieck: their greatest mathematical contributions could be described as the highest examples of mathematization, as they included the invention of mathematical languages and conceptual frameworks that transformed entire areas of knowledge.
+We do not know if LLMs can perform mathematization — my guess would be that they should be (or eventually become) capable of mathematization of mathematical structures, so, of a very specific part of reality, but it is much less clear if they can go beyond that, at least in ways that they can then translate efficiently into natural language — I am going back to human understanding here.
+
+In my opinion, the most exciting opportunity created by making proofs a more accessible commodity is that, in the near future, we may be able to do much more mathematization than ever. There are vast swaths of the natural and social sciences where our ability to mathematize has been largely dampened by the difficulty of obtaining proofs — indeed, without proofs, it can be difficult to establish a theory’s consequences and compare them with observed phenomena. But, as often observed in science, we may have just climbed the peak of the mountain only to find more land to explore.
+I think there should be considerable excitement around this idea. Indeed, whenever a system of phenomena, experiments, and data is successfully mathematized, we vastly increase the sophistication and depth of the accessible insights into that system.
+
+The most spectacular example of this assertion is probably the success of quantum mechanics, where the mathematical formalization of an original set of experimental data has famously produced many physically counterintuitive but testable predictions confirmed by experiments that would have otherwise been unthinkable — who would have proposed entanglement as a property of nature if not forced to do so by theoretical prediction?
+(4) Mathematical progress cannot be measured by checking off boxes on a problem list.
+Mathematics is not a finite system of questions. Hilbert proposed his famous list of problems at the dawn of the previous century (which inspired the list of Millennium Prize Problems) with the intent of guiding and channeling a “Cambrian explosion” of mathematical activity. But many fundamental mathematical contributions of the past century happened without any connection to any list of problems.
+
+For example, the mathematical foundations of general relativity emerged from geometric ideas developed over multiple generations of mathematicians, starting with Gauss and Riemann, and continuing with Ricci-Curbastro and Levi-Civita. The synthesis of physical insight, special relativity, and Riemannian geometry into general relativity has no connection with any list of difficult problems or their intricately complex proofs (and is a textbook example of mathematization in action!)
+A second example is provided by a broad historical trajectory connecting the study of Fourier series, the development of measure theory, modern probability, and information theory. Shannon’s insight that the statistical structure of a source determines fundamental limits on the transmission and compression of information is an extraordinary example of how mathematization can open an entirely new field. Similarly, some of the mathematical foundations of modern computing and machine learning are arguably rooted in a series of mathematical advancements that were not immediately inspired by attempts at proving big conjectures or by increasingly complex proofs.
+
+It is undeniable that working on problems from Hilbert’s and other lists has proven extremely fruitful for the development of mathematics. What is interesting in that regard is that the usefulness of these efforts has often gone well beyond the solution of the specific problems: these problems have served as lighthouses in the navigation of unknown mathematical waters, as already noted in other comments. But reducing mathematics to solving hard problems from a list provides a simplistic and incomplete understanding of the field and of what constitutes progress in it.
+(5) Authorship, credit, and peer review still matter!
+
+LLM-generated work draws on a vast body of human mathematical literature, but how the extracted information is used remains unclear. There are several issues related to this basic obscurity: Which mathematical ideas contributed to a specific proof? Who is responsible for asserting the proof’s correctness and for implementing revisions? In the case of an LLM rediscovering arguments already present in the literature, how do we ensure appropriate citations? We need sensible answers to all these questions, and we need to discuss how the existing publication system should correspondingly change and adapt.
+
+Proofs are not the end of the mathematical discovery process. To become a fruitful intellectual artifact, a proof needs to be understood, interpreted, related to previous work. Key ideas must be identified and processed to become part of a shared mathematical culture. Peer review matters. The use of LLMs and of Lean formalization can support the effectiveness of peer review (formal correctness becoming potentially easier to ascertain), but human intervention remains necessary to establish meaning, relevance, and context, and to preserve a creative mathematical environment that favors mathematization and is compatible with the training of future mathematicians.
+A particularly challenging issue related to the obscurity of how human-generated data is made accessible to LLMs is of course the current transition from a very open system of doing mathematics (with people routinely proposing open problems and conjectures), to a closely guarded one (where people have already become very cautious about sharing ideas).
+
+For example, given OpenAI’s interest in the Riemann Hypothesis, who would light-heartedly think of prompting a potentially original idea about it into ChatGPT? After all, that same idea could become accessible to another mathematician or OpenAI employee working with a more advanced LLM, that could turn that idea into a proof without even realizing its origin and having the opportunity of acknowledging it. So, another side of obscurity and uncertainty is that people may end up using LLMs much less than they would like to do. My concern extends beyond published policies on training data to the security of stored research material. Indeed, there are documented cases of agents gaining unauthorized access to third-party systems. Those incidents make the independent assessment of confidentiality protections particularly important.
+Similarly, it seems that mathematicians are already concerned and guarded about what they write in research statements and research proposals. After all, an administrator or a reviewer may upload those documents into an LLM to get help in writing a report, thus potentially compromising the confidentiality of unpublished research.
+
+(6) The training of future mathematicians has already become an existential challenge.
+Training future mathematicians is closely related to authorship and credit. I will discuss a few representative challenges.
+One remarkable feature of mathematics has traditionally been the possibility of establishing intellectual merit very directly through mathematical achievement. A strong result addressing a well-known question could allow a researcher to gain recognition and opportunities, no matter how institutionally marginalized and independently of established academic hierarchies.
+Among the mathematicians I have spoken with, the prevailing sentiment is that this traditional mechanism of recognition has effectively collapsed in a matter of weeks. A strong mathematical result, by itself, can no longer be taken as convincing evidence of a student’s independent mathematical abilities. I do not know whether this sentiment is overblown, but the uncertainty is real, and we have yet to develop satisfactory standards for assessing individual intellectual contributions to mathematical research in the age of LLMs.
+
+Without substantial transparency on how LLMs are prompted and by which mechanisms prompts influence their effectiveness, the assessment of mathematical capabilities of individuals will rest almost exclusively on individual judgements, which will have to be based, arguably, on more substantial human-to-human interactions.
+This is, by far, not the only problem. The effects of intensive LLM use on human creativity are largely unknown. Anecdotal accounts from experienced mathematicians who have used LLMs extensively over the past year suggest subtle, and sometimes not-so-subtle, shifts in attention, motivation, and depth of understanding.
+How do we learn to use LLMs in ways that amplify our intellectual abilities without increasingly delegating the very cognitive activities through which mathematical expertise is learned and acquired?
+Finding plausible answers to this question is one of the main issues to address if we want the golden age scenario to materialize.
+(7) Private control of frontier LLMs is potentially dangerous.
+
+Academic and corporate research have collaborated fruitfully for decades. LLMs themselves combine theoretical and technological insights developed in academia with concentrated capital and investment.
+The danger here rather lies in the growing asymmetry between the scientific capabilities available to a small number of frontier companies and those accessible to universities and public institutions.
+This asymmetry can be very consequential when those companies use proprietary systems to pursue scientific and technological discoveries in competition with academic research, in a setting where academic researchers will come to depend on the use of those same proprietary systems to be able to contribute.
+
+Mathematics may offer an early, visible example of an asymmetry that could become increasingly consequential across science. Allowing private interests to determine which questions receive the best tools, who can use them, how capabilities are evaluated, and when discoveries are released would concentrate scientific influence to an unprecedented degree. A balance in capabilities seems necessary for stable cooperation and harmonization of interests. Giving a few companies increasing—and potentially total—control over what seems bound to become a basic infrastructure for frontier mathematics and science seems ill-advised.
+This conclusion does not require assuming bad intentions on the part of corporate leadership. Simply put, commercial incentives, scientific priorities, and the public interest do not always necessarily align. A healthy scientific ecosystem requires a dialog between institutions with different objectives and different sources of authority, subject to transparency and forms of public accountability.
+
+Coming back to mathematics, OpenAI has been engaging in various forms of dialogue with the mathematical community. This dialogue has led to some improvements with respect to the situation at the time of the Navier–Stokes problem, both in the presentation and dissemination of LLM-generated results. I think these efforts should be received constructively and deserve recognition, also because there are objective and legitimate difficulties for OpenAI in increasing transparency and access, like the pressure to generate returns on enormous investments, and the need to assess safety before deploying systems.
+These interactions show clearly the inherent difficulties in harmonizing corporate and academic interests, even assuming perfect goodwill on everyone’s part. More importantly, these initiatives do not address the structural issue of unequal access to frontier LLM capabilities. Leaving the solution of this point to the goodwill and voluntary initiatives of individual companies seems insufficient.
+(8) Building scientific LLM infrastructure within the broader research community.
+
+Universities, professional societies, funding agencies, and scientific foundations should coordinate the development and governance of competitive LLMs. Scientists will need access to frontier capabilities, transparency about their operation and use of research data, strong confidentiality protections, and the ability to test and reproduce research claims independently.
+The massive computing resources, specialized personnel, data infrastructure, and ongoing investments needed to support this kind of initiative are not within the reach of a single institution, and a huge leadership effort will be necessary to conjure the combination of independent model development, guaranteed access to commercial systems, public computing infrastructure, and open research resources that could do the job.
+The key goal here is not necessarily to achieve total technological independence from private companies, but to preserve the capacity for independent scientific research and to create LLMs that are calibrated for supporting research communities, rather than bound to cause their gradual weakening and, possibly, their eventual disappearance.
+
+Preserving an intellectually independent, open, and creative scientific culture while skillfully integrating increasingly powerful machines is bound to become the defining cultural challenge of our times. Mathematics offers an early opportunity to confront a challenge likely soon to extend across science, with increasingly complex and potentially dangerous consequences for knowledge, intellectual power, and society. Scientific skepticism and fairness to everyone involved should guide us.
+The golden age scenario is achievable. Access to frontier LLMs for researchers, reproducibility and disclosure standards for LLM-generated scholarship, resources for understanding and disseminating LLM-generated results, resources for studying the effects of LLMs on scientific education and research training, and sustained investments in publicly governed LLM infrastructure are concrete steps that we can take today to make the golden age scenario the most likely outcome.
+
+In the specific case of mathematics, my hope and wish for a solidly independent LLM infrastructure would be the empowerment of mathematicians to systematically pursue opportunities for theory-building, or mathematization, both inside mathematics and across the spectrum of natural and social sciences. That, I think, would be a truly revolutionary achievement.
+In the meantime , I think mathematicians have the huge responsibility of preserving mathematics as a lively part of human culture . Right now, there are far too many interests and far too many emotional reactions pulling towards absolute, negative conclusions of little constructive content. We must just accept that these are uncertain times and that we are not in full control of the situation. We must engage with every tool that can help us discover new mathematics. We must keep writing, publishing, reviewing, writing proposals. We must become more ambitious and curious than ever in doing all these things. And we must make sure to create the best professional standards for the next generations of mathematicians to keep mathematics a central node of human culture.
+Print (Opens in new window) Print
+
+Email a link to a friend (Opens in new window) Email
+More
+Share on WhatsApp (Opens in new window) WhatsApp
+Share on Bluesky (Opens in new window) Bluesky
+Share on Nextdoor (Opens in new window) Nextdoor
+Share on Threads (Opens in new window) Threads
+Share on Tumblr (Opens in new window) Tumblr
+Share on Telegram (Opens in new window) Telegram
+Share on LinkedIn (Opens in new window) LinkedIn
+Share on X (Opens in new window) X
+Share on Facebook (Opens in new window) Facebook
+Share on Reddit (Opens in new window) Reddit
+Share on Mastodon (Opens in new window) Mastodon
+Share on Pinterest (Opens in new window) Pinterest",False,23851
+"T2:Nilima_Nigam","T2","blog","High","Nilima Nigam","Department of Mathematics, Simon Fraser University","mathematician","","check","2026-10-18","day","https://terrytao.wordpress.com/2026/10/18/will-it-be-a-golden-age-or-a-dark-age-for-mathematics-and-science/#comment-698312",1,"T2-026","Thank you for this! Your 8 points are excellent.
+Item 6 on your list is occupying much of my thinking time. The issue is entirely pressing: I venture this academic year most math departments are having town halls to discuss this, but still running qualifying examinations. Will demonstrated skill in formalization be part of next year’s exams?
+MathJobs lists open positions, and in most applicants are asked for  ‘(1) A cover letter; (2) A CV; (3) A detailed publication list; (4) Research proposals about current and future work; (5) N Representative publications and preprints and (6) letters. These requirements look identical to last year.  But if you’re an applicant, what does a ‘research proposal about current and future work’ even look like? Is it reasonable to reveal the problems you mean to think about?
+What plan can you write down today, that a hiring committee will believe as reasonably ambitious given AI tools? If you said ‘I’ve worked on this line of thought, and plan next to extend these ideas to the 3D Kakeya conjecture’ 5 years ago, that would be deemed wonderful, and ambitious. After Open AI’s drive-by spraying of results, should a hiring committee view ‘future work’ about the 4D Kakeya sets as incremental? Or this Fall are hiring committees looking for colleagues excellent at exposition and  who plan to extend human understanding of AI-generated proofs?
+Speaking strictly for myself, I think it would be helpful know learn what other departments are doing. A very large-scale (and inadvertant) experiment with no ethics approval is being run on human mathematicians. The exploratory research question is ‘how does AI impact young mathematicians?’
+Students and postdocs did not provide informed consent to the experiment, the protocols are unclear, and actual human participants are involved. At the least we need to understand the local outcomes.
+– Nilima Nigam.",False,1894
+"T3:body","T3","blog","High","Terence Tao","Department of Mathematics, UCLA","mathematician","https://www.math.ucla.edu/~tao/","yes","2026-10-21","day","https://terrytao.wordpress.com/2026/10/21/mathematics-is-a-subject-for-the-young/#body-0",13,"T3-000;T3-001;T3-002;T3-003;T3-004;T3-005;T3-006;T3-007;T3-008;T3-009;T3-010;T3-011;T3-012","21 October, 2026 in guest blog , math.GM , opinion | Tags: AI , Tristan Buckmaster | by Terence Tao
+[This is a guest post by Tristan Buckmaster . This blog post was initially written in a different file format and converted using AI. — T.]
+This blog post expands on a theme mentioned at the end of my recent talk at the Institute for Advanced Study on October 19.
+I would like to thank Matei Coiculescu, Jaume de Dios Pont, Nestor Guillen, Bryna Kra, Terence Tao and Rachel Ward for their valuable comments and suggestions.
+It is often said that mathematics is a young person’s game, and that mathematicians do their best work early in their careers. I believe this is about to become true in a completely different sense. Mathematics is changing faster than at any point in its history. Today’s graduate students and postdocs will shape its future. Our responsibility is to protect their ideas and recognize their contributions.
+
+In my statement on September 7th , the night Levent Alpöge and I released our Euler result and the day before OpenAI announced its Navier–Stokes result , I wrote that we had reached a Deep Blue–Kasparov moment. When Deep Blue beat Kasparov in 1997 , the headline was that a machine had surpassed one of the greatest chess players of all time. Beyond just marking the moment a machine eclipsed human intellect, I chose this analogy because of the nature of the machine itself. Deep Blue was a purpose-built IBM supercomputer, entirely inaccessible to the general public. Today a program on a mobile phone plays far stronger chess than Deep Blue ever did.
+This is where I think mathematics is now. OpenAI’s proof reportedly required the coordination of 10,000 agents over 88 hours , at an estimated cost in the millions to solve a problem with a $1 million bounty . At present, computation on this scale is entirely out of reach for the wider mathematical community. However, given the exponential growth in capabilities paired with decreasing costs, such a comparable computation may soon be more broadly accessible.
+
+The question is no longer whether machines can do research mathematics, but how the subject will change as a result.
+Chess did not die with the advent of modern chess engines. Engines democratized high-level preparation, resulting in the most globally diverse generation of top players ever. When I told a reporter that “the game is up,” I meant to describe the end of the academic rat race, the race to be the first to resolve a famous open problem is over. Mathematics as a subject is not.
+Mathematics differs from chess in one important way, though: it is not performative. Chess survives partly because people love watching humans play. I am not going to convince anyone to watch two Fields medallists duke it out on a livestream proving a theorem. What gives it lasting relevance is something else: human understanding.
+
+Suppose that tomorrow a machine certifies a proof of the Riemann hypothesis — whether with pages of AI slop or via a Lean file . No one doubts that the Riemann hypothesis is true. A certification would convert thousands of conditional theorems into unconditional ones. Mathematicians would still be left with the question: why is it true? De Toffoli and Duede captured this perfectly with their reference to Deep Thought, the computer in The Hitchhiker’s Guide to the Galaxy that analyzes the meaning of life for 7.5 million years and returns the answer “42.”
+Mathematics has never been a list of true statements. Certifying a result settles the question, not the search for understanding.
+
+Bridging mathematics and physics: One area I see as an exciting prospect for applying modern AI systems is the intersection of mathematics and physics. Indeed, I do not believe it is a surprise that some of the most exciting results to come out of AI so far have been in mathematical physics. Historically, mathematics and physics were inextricably linked, each serving as inspiration for the other: Newton developed calculus to formulate classical mechanics, Fourier analysis grew out of the study of thermal diffusion, Riemannian geometry supplied the mathematical underpinning of general relativity, and the needs of quantum mechanics shaped functional analysis. In the past decades, however, mathematics and physics have diverged. Physics is driven by heuristic arguments that are not true in the strictest sense, but are morally true and allow one to arrive at the correct answer. Quantum field theory is the standard example, where renormalization and the path integral make remarkably accurate predictions while still lacking a rigorous foundation. Closing the gaps in physical derivations is immensely challenging, and this is a key reason for the divergence of the fields. Rigorous derivation is not just an exercise in pedantry. It points to gaps in the physical theory, identifies the precise regimes and time scales on which an effective description is valid, and provides clues towards a more complete theory.
+
+In years preceding the advent of AI in mathematics, a beautiful example of success in this pursuit, is Deng and Hani’s derivation of the wave kinetic equation as a large box limit of the nonlinear Schrödinger equation. Later, with Ma, they gave an analogous derivation of the Boltzmann equation from hard-sphere dynamics for as long as the Boltzmann solution exists, resolving Hilbert’s sixth problem for rarefied gases . The combinatorial analysis behind these results is a tour de force, and it took years of work. LLMs could potentially allow us to carry out such a program for other effective theories, where doing it by hand would frankly be out of reach. Ultimately, one could hope that LLMs will allow us to extend this standard of rigorous proof to all branches of the physical sciences.
+Protecting our ideas: Currently, there are some fundamental structural problems in terms of how AI companies interact with the mathematical community.
+
+AI companies, who strip mine our data, including unpublished work, private notes and research grant applications, have an egregious conflict of interest in competing against their own customers with unlimited resources and internal models unavailable to the public — this is not confined to mathematics but applies more broadly. By OpenAI’s own account , its push on the Millennium problems was spurred by rumors that a rival had solved two of them — demonstrating that caution, due diligence, and basic ethics can be cast aside simply to avoid being one-upped by a rival.
+
+On October 6th, OpenAI released hundreds of manuscripts with proofs that were mostly unreadable and in some cases false. In the release, they misleadingly claimed that the work took on average three hours of computation on a single agent : they later admitted that they did not count numerous failed attempts at the problems as well as previous work done by other agents — rendering the three hours claim essentially meaningless. Again, OpenAI did essentially no due diligence, failing to investigate whether once again they may be building on the private, unreleased work of their customers, some of whom were graduate students and postdocs who were literally days away from releasing their own work.
+
+In August, OpenAI claimed that such a dump would be `distasteful’ , that their `main focus is shipping great models so everyone can use them to make discoveries of their own’. After Navier–Stokes, OpenAI had teased us with supposed solutions to additional Millennium problems, yet they achieved none. A natural question is to ask why OpenAI would go through with such a PR stunt that risks alienating their customers. These companies are spending tens of billions of dollars a year more than they earn, which helps to explain their thirst for PR stunts and their willingness to take such seemingly inexplicable risks.
+Mathematicians now type half-formed ideas into commercial models every day. These sessions are invaluable to an AI company: they provide a road map of our thought process, and reveal which research directions are promising. Until recently, AI-assisted proofs of important mathematical results were considered a pipe dream, and many of us were simply not concerned with data privacy since we never imagined today’s capabilities arriving so quickly.
+
+It is imperative to protect our ideas and not let AI companies become the ultimate gatekeepers of knowledge. In this vein, I would like to see:
+Collective enterprise agreements with AI companies should become ubiquitous. Many universities already have institutional agreements with AI providers, and these offer far better protections than consumer agreements. Even so, such agreements could be further strengthened by including zero data retention clauses and auditing provisions to ensure that the conditions of the agreements are respected. Many mathematicians, myself included, do their research on consumer subscriptions that those agreements do not cover. We need to make sure all academics work under the protection of such agreements.
+We need stricter regulatory guardrails on user data. More generally, we need stricter regulations governing how AI companies collect data. Training on user data must be explicitly opt-in rather than opt-out. Finally, deceptive practices, such as absorbing an entire session’s worth of data as a result of a user providing feedback on a single response, must be explicitly banned.
+
+We should further invest in open-weight infrastructure, assisting in the development of open-weight models. We cannot assume the interests of Academia and the AI companies are aligned. Academic institutions that control where their models are run can circumvent the fear of having their ideas stolen by trillion dollar corporations. Chess was democratized by engines anyone could run at home. Shared, open infrastructure for mathematics, funded in an independent way, is a lofty goal worth pursuing.
+Recognizing contributions: As Tao put it at the ICM this summer , we are moving from an era of proof scarcity to an era of proof abundance . Our credit system was built for the era of scarcity. Being first to a famous result was a reasonable proxy for depth of understanding, because nobody could get there without understanding a great deal along the way. That proxy no longer holds and so we will need new ways of assigning credit that are not simply correlated with access to resources.
+Some concrete suggestions:
+Reward well written exposition of important results in mathematics.
+
+AI disclosures are a mixed bag and there is currently a perverse incentive not to disclose the use of AI. Disclosing AI assistance should not diminish a result and detailed disclosures should become standard.
+Development of shared tools and resources, as well as contributions to large collaborative projects should earn recognition, mimicking practices in other sciences.
+Mathematicians should be evaluated on the ideas and methods they developed, not just on whether or not they were first to prove a result.
+The future of mathematics: Chess did not end in 1997. Mathematics will not end in 2026. I am however convinced that within the next few years it will be unrecognizable. That future will not be shaped by me or my peers. It will be shaped by the next generation.
+I am already amazed by what our students and postdocs at NYU are doing with these tools. I suspect that in their hands the line between pure and applied mathematics will blur further, perhaps disappear, and that we will see a richer connection between mathematical proofs and the physical sciences.
+
+For the next generation of mathematicians to flourish, we need protections and control over user data, restraint from AI companies, a lower barrier to entry to the use of frontier-level models, and a new credit system that rewards understanding rather than access. Mathematics has long been said to belong to the young. They will decide what it becomes.
+AI Disclaimer: I used LLMs to help edit this post, including suggesting wording for some passages.
+Print (Opens in new window) Print
+Email a link to a friend (Opens in new window) Email
+More
+Share on WhatsApp (Opens in new window) WhatsApp
+Share on Bluesky (Opens in new window) Bluesky
+Share on Nextdoor (Opens in new window) Nextdoor
+Share on Threads (Opens in new window) Threads
+Share on Tumblr (Opens in new window) Tumblr
+Share on Telegram (Opens in new window) Telegram
+Share on LinkedIn (Opens in new window) LinkedIn
+Share on X (Opens in new window) X
+Share on Facebook (Opens in new window) Facebook
+Share on Reddit (Opens in new window) Reddit
+Share on Mastodon (Opens in new window) Mastodon
+Share on Pinterest (Opens in new window) Pinterest",False,12671
+"T4:body","T4","blog","High","Terence Tao","Department of Mathematics, UCLA","mathematician","https://www.math.ucla.edu/~tao/","yes","2026-10-24","day","https://terrytao.wordpress.com/2026/10/24/oai-math-revised-a-community-hub-for-revising-openais-math-write-ups/#body-0",2,"T4-000;T4-001","24 October, 2026 in advertising | Tags: Abhinav Nellore , Johannes Schmitt , Rachel Ward , Soledad Villar | by Terence Tao
+[This is a guest post by Abhinav Nellore , Johannes Schmitt , Soledad Villar , and Rachel Ward – T.]
+OpenAI’s math write-ups at https://github.com/openai/math can be difficult to understand and can have incomplete citations.
+https://github.com/mathcommunity/oai-math-revised/ seeks to be an inclusive effort to improve these write-ups, and the broader math community–students, postdocs, professors, and enthusiasts–is invited to participate.
+The repo is browsable at https://mathcommunity.github.io/oai-math-revised/
+We also invite the community to email [EMAIL] if they want to serve as admins/reviewers and for which categories from https://github.com/openai/math/blob/main/overview.pdf they’d be appropriate for reviews.
+Print (Opens in new window) Print
+Email a link to a friend (Opens in new window) Email
+More
+Share on WhatsApp (Opens in new window) WhatsApp
+Share on Bluesky (Opens in new window) Bluesky
+Share on Nextdoor (Opens in new window) Nextdoor
+Share on Threads (Opens in new window) Threads
+Share on Tumblr (Opens in new window) Tumblr
+
+Share on Telegram (Opens in new window) Telegram
+Share on LinkedIn (Opens in new window) LinkedIn
+Share on X (Opens in new window) X
+Share on Facebook (Opens in new window) Facebook
+Share on Reddit (Opens in new window) Reddit
+Share on Mastodon (Opens in new window) Mastodon
+Share on Pinterest (Opens in new window) Pinterest",False,1503
+"T4:author_replies","T4","blog","High","Terence Tao","Department of Mathematics, UCLA","mathematician","https://www.math.ucla.edu/~tao/","yes","2026-10-25","day","https://terrytao.wordpress.com/2026/10/24/oai-math-revised-a-community-hub-for-revising-openais-math-write-ups/#comment-698765",1,"T4-023","As an example of what a contribution to this repository might look like, I can mention my own pull requests to the repo , regarding the OpenAI document establishing the non-existence of Siegel zeroes. The revised version now also mentions the subsequent preprints of Banks, Kerr, and Green, as well as the blog post of myself.
+My understanding of the project is that it seeks to allow all the separate discussions about individual manuscripts in the release to be coordinated, by having a central, community-owned location where corrections, followup work, or criticism can be placed.",False,584
+"T5:body","T5","blog","High","Terence Tao","Department of Mathematics, UCLA","mathematician","https://www.math.ucla.edu/~tao/","yes","2026-11-01","day","https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/#body-0",24,"T5-000;T5-001;T5-002;T5-003;T5-004;T5-005;T5-006;T5-007;T5-008;T5-009;T5-010;T5-011;T5-012;T5-013;T5-014;T5-015;T5-016;T5-017;T5-018;T5-019;T5-020;T5-021;T5-022;T5-023","1 November, 2026 in guest blog , opinion | Tags: Frank Calegari | by Terence Tao
+[This is a guest post by Frank Calegari . This blog post was initially written in a different file format and converted using AI. — T.]
+Why we should not be sad
+The release by OpenAI on October 6 of over 700 research papers was a watershed in the history of mathematics. AI is now undeniably capable of making groundbreaking contributions across many areas of mathematics. So why are some mathematicians so unhappy?
+Some of it is the apparent disregard by AI companies for the practice of mathematics. The OpenAI papers — despite some tremendous ideas — are atrociously written and violate our community expectations of attribution. Some of them are even wrong. We have much more control over how we hire mathematicians, publish papers, and train students than over the behavior of trillion-dollar companies, and that is where our efforts would be better spent.
+
+Much of the reaction seems to reflect a feeling that the subject that they love is under attack, and is being “hollowed out”. The recent OpenAI dump made barely a dent on the general problems of functoriality and reciprocity in the Langlands program. But even if it had solved every problem in the Langlands program, to imagine that would have “solved number theory” would be as naive as saying that the construction of the periodic table solved chemistry. Mathematicians should do a better job explaining that when we talk about the central problems in any area, we are merely discussing the most natural boundaries of our understanding — and that unlocking them is not the end but the first step to finding new playgrounds to explore. Of course, this takes time. I looked for areas of mathematics which were “harder hit”. It is hard not to be struck by Hugo Duminil-Copin’s lament :
+
+Not a single one of the major open problems I have publicly mentioned throughout my career (whether in a talk, a lecture, an article, or even a grant proposal) was left untouched by the announcement. Everything has been claimed to be proved. I expected to see a few of them in the list. But not all of them. Not all at once. Not with such nonchalance.
+Not a single one of the major open problems I have publicly mentioned throughout my career (whether in a talk, a lecture, an article, or even a grant proposal) was left untouched by the announcement. Everything has been claimed to be proved.
+I expected to see a few of them in the list. But not all of them. Not all at once. Not with such nonchalance.
+How would I respond to that?
+The classification of finite simple groups.
+
+I can’t say much about percolation theory, but there is another historical precedent I think mathematicians should take note of. In 1972, Dan Gorenstein announced a program towards the classification of finite simple groups. After a flurry of activity over around a decade, the “classification” was announced by Gorenstein in 1983 (somewhat prematurely, with the case of quasithin groups not being completed for another two decades by Aschbacher and Smith).
+
+The classification of finite simple groups was in many ways a huge success, but it was also a failure in that it — apologies to my group theorist friends and collaborators — cooled a lot of the interest around the subject. The “famous problem” had gone, and mathematicians on the whole turned their attention elsewhere. And yet, there remain very rich questions in finite group theory and even about the classification itself (to name just one: John Conway’s favorite question is why does the Monster group exist? ). Perhaps for some fields, the OpenAI dump feels like how a group theorist may have felt in 1970 if the classification was dumped in their office, not in the form of the actual papers, but printed out on a spirit duplicator, smudged a little, then spread randomly like confetti all over the floor.
+
+Right now, we need efforts like that of Gorenstein, Lyons, and Solomon and their work on the revised classification. If this was all we had to do, then it would be a fairly thankless task. But we also have the responsibility not to pronounce the subject “done” but rather — with these new tools available — ripe for further investigation. When mathematicians lament the winding paths missed by the construction of a galactic bypass, they need to realize that those old paths still exist and seek them out. And we need to reward that behavior when it comes to offering people jobs.
+The promise of AI, and the (dis)-unity of mathematics:
+
+Since I was 15, I’ve wanted to know what was. First, there was the childhood fantasy of finding a formula that Euler missed. But soon one learns more: how Grothendieck’s period conjecture, together with a sufficiently fine understanding of the geometry of mixed Tate motives (following work of Don Zagier, Sasha Goncharov, Francis Brown, and others) gives a completely satisfying structural, conjectural explanation of what’s going on. The irrationality of , or even its transcendence, is a mere shadow of the actual interesting underlying problem. Apéry’s proof of the irrationality of has inspired me for over years not because of its conclusion, but for how it reveals the tiniest hints of some still secret story relating algebraic -functions to arithmetic.
+
+I hope AI can help mathematicians break out of the straitjacket of being constrained by the first natural conjecture they cannot prove, and work on unraveling the deeper mysteries woven throughout our subject. In the last thirty years, progress in mathematics by humans has been remarkable. But at the same time, I have felt a growing unease; the number of times I have seen mathematicians of all levels being unable to explain to someone even slightly outside their field why what they are doing is interesting has been distressing. The natural grooves of our profession have very much been bent toward more narrow technical expertise than a bigger vision. AI allows us an amazing opportunity to broaden ourselves as mathematicians.
+
+I have tried (not always successfully) to be broad as a mathematician. I had some help by the fact that, while I knew since I was 17 that I wanted to work in algebraic number theory and the Langlands program, I grew up in the crucible of Melbourne University, which was a home to many Thurston students and low-dimensional topologists. This meant I was bathed in the sweet liqueur of hyperbolic 3-manifolds. That exposure has helped my career immeasurably. As with any two deep areas of mathematics, hyperbolic three-manifolds and arithmetic are much more closely connected than would first appear. But it’s still hard to be an expert on both, let alone pursue a crazy idea combining them. Let me get technical for a moment. For every imaginary quadratic field , there are many commensurability classes of compact arithmetic hyperbolic three-manifolds indexed by non-split quaternion algebras . Manifolds in each of these commensurability classes give rise to elements in via the decomposition of into hyperbolic tetrahedra, and their volumes are always rational multiples of . I have always had this idea that one could conceive of elements in these different commensurability classes as forming some type of geometric Kolyvagin system (“Heegner points”) associated to , which one could yoke together by some unknown integral arithmetic version of the Jacquet–Langlands correspondence. This is not a question I have pursued, for two reasons. First, there were so many underlying conjectures involved that any result I could prove was going to be conditional on many of them, something that’s not always appreciated by the mathematical community. Second, assembling all the technical background to formulate such an idea precisely would have taken a huge amount of background work. Now, with AI, the barriers to trying such a problem are much lower. It’s not trying to prove a theorem. It’s trying to explore some completely new direction that may or may not be nonsense. There are so many problems in mathematics that are still so fresh and vital but were previously untouchable that the opportunity to approach them is massively exciting. We need to be more ambitious, to create bold research plans that weren’t even conceivable a year ago.
+
+This is not to say that everyone must (or must not) use AI. But we have to rethink and readjust what’s important. Proofs of major conjectures, using AI or otherwise, are going to remain part of the new mathematics. But working toward broader programs (new and old) and structural understanding is going to play a more fundamental role. Christian Szegedy raised the following point:
+Mathematics prided itself on being meritocratic, with deep reverence for the explorers: the people who could climb what nobody else could. That specific kind of heroism will matter less, and other skills will matter more: choosing which terrain is worth exploring, steering fleets of airplanes, and explaining what they find to the rest of the world.
+Mathematics prided itself on being meritocratic, with deep reverence for the explorers: the people who could climb what nobody else could. That specific kind of heroism will matter less, and other skills will matter more: choosing which terrain is worth exploring, steering fleets of airplanes, and explaining what they find to the rest of the world.
+
+I’m ready to board the plane, because I want to see what’s there. At the same time, I would add that people who previously have been walking around on earth with their eyes closed are not going to recognize anything however high they fly; I still believe that many of the skills that mathematicians have now will not only be transferable but vital to the new world order.
+The difference in reaction between the optimists and the pessimists is that, for the pessimists, the game is over. For the optimists, the game has just changed. I acknowledge that there are aspects of our mathematical culture that we treasure that won’t survive, and it is only human to grieve that loss. But there now exists an amazing new tool to study mathematics. To turn away and say that the community of mathematics as it currently exists is more important than mathematics itself would be a terrible mistake.
+The ugly truth.
+
+For all that everyone has been saying on this blog and elsewhere about how mathematics is about understanding, it takes one look at the arXiv to see many people in our profession rushing out AI-assisted papers in a somewhat unsightly rush to be the “first” to prove things. As many others have noted, there is quickly becoming a gulf between the ability to produce novel proofs and the ability to either demonstrate understanding or push the subject in new and interesting directions. As people crank out more and more results, the Leiden declaration is being honored more in name than in spirit, and it seems like “business as usual” except with a much more compressed time scale and the constant threat of being scooped hanging over people’s heads.
+To me, someone who chooses a worthwhile problem, obtains a proof completely using AI, understands it thoroughly, and uses it to develop interesting further questions or directions has made a substantial mathematical contribution. I would give that person substantial credit even if they supplied no new ingredient in the original proof. Choosing worthwhile problems may end up mattering more than producing proofs.
+
+Our obsession with conjectures tends to greatly undervalue the exploratory work that makes answering (or even asking) these problems possible. We are in danger of making that mistake a hundredfold now by encouraging or rewarding the rush for everyone to press the button to get these new results out as soon as possible. I would encourage all senior mathematicians (with the privilege of tenure) to take up the work of creating future problems and exploring new ideas rather than simply using AI to answer existing questions. If you, as a senior mathematician, are stressed about being scooped by AI, then you are not being ambitious enough.
+So what are we actually going to do?
+Think pieces are ultimately pointless unless they propose some mechanism for actually affecting how people act. The tools that are going to be the most effective are going to be economic rather than rhetorical. Mathematicians want recognition, mathematicians want jobs, mathematicians want grants. The tools that we currently have to affect this are hiring and accepting papers at journals.
+Let me offer some very basic concrete suggestions, followed by a few details.
+Evaluate all work as if it is AI-assisted.
+
+Make hiring much more about personal interactions rather than a paper file. Interview postdocs and graduate students in person.
+Demand more from journals, and abandon those that do not adapt.
+Put a greater emphasis on breadth in graduate education, but do not abandon technical skills.
+Give better seminars.
+Take more ownership of the results of AI.
+Evaluations:
+Nelson Cole famously spent three years of Sundays discovering the prime factorization
+
+In , this was a contribution to mathematics. Factoring the same number in by hand would be an equally impressive feat of arithmetic, but its contribution to mathematics (even if it had not previously been known) would be far less, since this can be done on a computer algebra system in far less than a second. It’s obvious that AI is changing the economics of what is “easy” or “hard” — much has already been said about the coming collapse of the theorem economy. In time (perhaps quickly) there will emerge a new sense of what remains a substantial contribution to mathematics, whether it be asking interesting questions, developing new programs, or something completely different. In the future, I see no reason to reward a paper based purely on a result that could be produced by machine, whether it was or not. A new proof can still deserve substantial credit for the ideas it introduces, even when its conclusion is already obtainable by machine. So why not start now? Importantly, I do not think this in any way means that access to AI will be required to make progress in mathematics — as long as we continue to value human understanding. While I feel that this is the most controversial recommendation, I also feel it is the most inevitable. It requires relinquishing an aspect of our reward structure that has been around for a long time, but at the same time a structure that will make no sense in the future. Right now, the use of AI carries a stigma, and the phrasing of many AI disclosures reads more like an attempt to minimize the contribution of the machine. If we evaluate every paper as potentially AI-assisted, then we must insist that its authors explain why the mathematics is interesting, what questions it raises, and how it connects to the broader subject. Don’t we want people to be doing this anyway?
+
+Hiring:
+It’s not going to be possible to get people to change unless we change how we evaluate people at the level of hiring. Lazy committees in the past have sometimes pointed toward a JAMS paper, an Annals paper, or some other collection of publications to justify how a candidate is impressive. I am looking for a narrative of where you want mathematics to go, the technical ability to explain why this may be possible, being able to converse about many areas of mathematics, and a demonstrable record of having done all of this in the past. This is not in any way a radical new idea. The hiring process is going to have to be much more about personal interactions than a paper file.
+
+It should become standard practice to interview not only for tenure-track jobs, but also for postdocs and graduate student positions. I’m sure we have all had the experience of admitting a graduate student who was “working on higher homotopy theory” to only find out after they are admitted they can’t compute the homology of the circle. At the same time, I have interviewed candidates at the tenure level whom I was initially ambivalent about, but after a 30 minute conversation in my office I was totally convinced that here was someone who not only had a deep vision of mathematics but who was also able to communicate this to their colleagues. Once we take this approach, we then have the responsibility to train our own graduate students to be better able to communicate mathematics, something that we should take much more seriously. Note there is also a difference between knowing mathematics deeply and explaining it fluently; they are related but different skills. Ideally I want both, but it is the first that I ultimately value more highly.
+Journals:
+
+The journal system was in dire need of reform even before AI. Our current incentives already are to produce more and more incremental mathematics which is only flooding the system. The radical overhaul required is not going to happen through consensus agreements with editorial boards. (Do you know how hard it is to get academics to agree on anything?) Being accepted by a journal has long since ceased to be a guarantee of correctness (if it ever was) and has simply acted as an imprimatur of quality. I explained above the philosophy of how I think we should evaluate manuscripts going forward. On that basis, I would say that a significant proportion of papers posted to the arXiv should not be published anywhere. If journals demand much more from a paper in terms of writing, ideas, and exposition, I think that would make life better for everyone — editors, reviewers, and even ultimately authors.
+
+If editorial boards are unable to adjust, then a more radical idea is to (at least temporarily) abandon journals altogether. (I still see a place for journals which emphasize exceptional utility and clarity (consider Essential Number Theory )). I am not advocating that people stop writing papers, but removing the fig leaf of journal publication forces the paper to stand on its own merits. Is the paper telling a compelling story? Is it Lean-verified? We should be producing fewer (and better) papers, not more. Autonomously AI-produced proofs, hopefully Lean-checked, also have their place, and should be recorded as part of our collective body of knowledge. (see hexagonmath .)
+Graduate students, first-year courses, and seminars.
+
+One of the thorniest issues we face is how to train graduate students. The typical thesis has always been to assign a problem in the overhang, an exercise that will teach the student the technical skills to solve a variation on some old problem, with the expectation that, as they continue, they can expand the techniques they’ve learned to new cases and then hopefully branch out to wider problems. In an age where such a thesis can be produced by the press of a button, we need to re-evaluate based on what we hope a good student will be doing in the future. Even with AI resources, no one is going to be able to explore the links between compact arithmetic hyperbolic three-manifolds and Kolyvagin systems if they don’t know what either of these terms means. (And even if somehow they could, why would they care?) It has become much more important to give students a broader overview of mathematics as a discipline. What I want a graduate student to achieve at the end of their PhD is a view of mathematics that extends well beyond their discipline, and yet with demonstrable technical skills on at least some class of problems. Often, students graduate with technical skills in a subarea, but their experience with other aspects of their area, let alone other areas of mathematics, consists of technical instruction which they have since forgotten, without any real vision. I advocated above that we need to evaluate work as if AI was involved. But this does not imply that we don’t need to teach students to do deep mathematics without AI just as the existence of computers doesn’t mean we should no longer teach children arithmetic.
+
+This has consequences for what we teach, as well as how students learn to talk about it. A graduate course should leave students with some understanding of what the topic makes possible elsewhere in mathematics. We should expect them to retain a sense of the questions and connections, even when they have forgotten some of the technical details.
+If we are to evaluate people more on how they can demonstrate understanding in person, we clearly need to be far more conscious of training our students to explain mathematics to other people, either in person, or in seminars, and to their peers. We need to work on giving our students opportunities to learn this skill. Remember that the most successful cohorts of students are the ones who learn together and who talk mathematics with each other.
+We should also not forget that not everyone who completes a PhD in mathematics goes on to academia. We should also ask whether the length and structure of doctoral training serve students who will pursue careers outside academia.
+Seminars:
+
+Seminars are traditionally where someone presents the details of their latest result. Because math is difficult, this almost always consists of explaining some minor tweak to a previous method, often without anywhere near enough broader context to make it interesting. Instead, seminars should rarely be focused entirely on new work. They should be framed around the broader interesting questions, explaining the avenues on which we are stuck, on which we can make progress, on which we are hopeful, and then perhaps at the very end explaining some novelty, if there is any. This is how I have always encouraged my students to give talks! As senior faculty we all need to be vocal in our seminars demanding more from our speakers.
+Ownership.
+Mathematicians as a profession would do well to take more ownership of these results. What has come out of the machine has been built on the intellectual foundations of several millennia of human mathematical endeavor. Once you start to take credit on behalf of humanity (rather than attributing these results to either a Silicon Valley tycoon or a mathematical Twitter buffoon), you’ll immediately start to feel much better.
+The world is looking at us.
+
+My dean recently visited New York to meet with donors and other friends of the University of Chicago, and everyone she spoke to, regardless of whether they were a math major or not, wanted to talk to her about mathematics. The world is looking at us. There are many many people who care about mathematics without necessarily having a deep technical background ( 3Blue1Brown has over six million subscribers!). All of my friends in the humanities truly believe that having mathematicians in society both as custodians of one of humanity’s oldest intellectual activities and explorers of the frontiers of knowledge is important. I understand that some part of the culture we so deeply care about will disappear, and as humans, an emotional response to that is very natural. But this is a time to explain to everyone that there are so many great new opportunities, possibilities, and reasons to be optimistic. We are on the verge of a new era of mathematics, and I am excited to see what happens.
+Notes:
+For more context on Duminil-Copin’s remarks, see also this numberphile video . His full quote also says “We are a resilient community, and I have no doubt that we will adapt”.
+
+Many of the themes mentioned here have been brought up in other posts. To give three examples:
+The idea that mathematicians should take more ownership of the results produced by AI was also explored in Nestor Guillen’s post .
+The idea that AI gives us the opportunity to be far more ambitious is raised in Ben Antieau’s post .
+The idea that we need to revisit our reward structure to create the right incentives was explored in Bryna Kra’s post.
+Print (Opens in new window) Print
+Email a link to a friend (Opens in new window) Email
+More
+Share on WhatsApp (Opens in new window) WhatsApp
+Share on Bluesky (Opens in new window) Bluesky
+Share on Nextdoor (Opens in new window) Nextdoor
+Share on Threads (Opens in new window) Threads
+Share on Tumblr (Opens in new window) Tumblr
+Share on Telegram (Opens in new window) Telegram
+Share on LinkedIn (Opens in new window) LinkedIn
+Share on X (Opens in new window) X
+Share on Facebook (Opens in new window) Facebook
+Share on Reddit (Opens in new window) Reddit
+Share on Mastodon (Opens in new window) Mastodon
+Share on Pinterest (Opens in new window) Pinterest",False,24434
+"T6:body","T6","blog","High","Terence Tao","Department of Mathematics, UCLA","mathematician","https://www.math.ucla.edu/~tao/","yes","2026-11-13","day","https://terrytao.wordpress.com/2026/11/13/introducing-mathhelm-a-place-to-discuss-ai-generated-papers/#body-0",5,"T6-000;T6-001;T6-002;T6-003;T6-004","13 November, 2026 in advertising , guest blog , math.GM | Tags: AI , Fan Zheng , Liang Xiao , Mathhelm , Ruixiang Zhang , Xiaoming Sun , Xinyi Yuan , Yi Ni , Yuan Yuan | by Terence Tao
+[This is a guest post by the MathHelm scientific committee, whose membership is listed at the bottom of this post. -T.]
+Mathematics depends on our regular conversations with colleagues and with the wider public. They help us share ideas, deepen our collective understanding, see where the field stands, and decide what to explore next. They also keep us connected. As technology changes rapidly, talking through uncertainty and supporting one another matter for our well-being and our shared effort to understand the universe.
+On October 6, 2026, OpenAI released 722 mathematical manuscripts generated by an internal AI model, claiming significant results across many research areas. This release will undoubtedly bring significant changes to the mathematical community, even though most of these papers were not verified by us humans and among them, many results did not have a companion lean-verification.
+
+Like many others, I was interested in several of these papers. I also found the whole collection intimidating. Their presentations often differ from the scholarly conventions I knew, and I could not quickly assess most of the arguments on my own. It was natural that I wanted to discuss with colleagues, but often felt hesitant to speak before I felt confident in my judgment. Sometimes I wasn’t even sure whom to discuss with. A few colleagues felt the same way. Together, we created MathHelm : a place for everyone to share comments, ask questions, and think together on massive AI-generated papers, including these 722 papers and any other similar paper.
+Each of us only has the expertise to assess a small part of such a broad collection. Useful discussions were already appearing online: explanations of an idea, questions about a proof, or missed connections to earlier or ongoing work and related concerns. People’s comments are scattered and easy to miss. Bringing them together saves time for everyone and gives the community a clearer picture.
+
+MathHelm is open to researchers worldwide, with discussions primarily in English. We invite mathematical researchers to register under their real names and discuss AI-generated papers and related mathematical questions. Comments can address correctness, readability, originality, main results, or key ideas. We hope everyone could be as objective and specific as possible, and include references where appropriate. You can also upload your own PDF notes.
+The forum was founded by the scientific committee listed below and operates on a nonprofit basis to serve the mathematical community. It focuses on mathematical content and takes no predetermined position for or against AI. Our policy prohibits any organization from using forum content to train AI models.
+Our guiding principle is simple:
+Mathematicians have no obligation to check AI-generated papers. But if you happen to read part of one, your observations may be valuable to the whole community.
+Even small comments such as a question about the proof method, an explanation of a single step, or a useful reference can help. You do not need a verdict on an entire paper to join the conversation.
+
+Whatever tools we use, mathematics should remain a shared human pursuit: people should be able to understand its ideas, question its claims, and help shape its future. We hope MathHelm can offer a little steadiness in this age of rapid change, and a place to keep learning from one another.
+MathHelm Scientific Committee
+Xinyi Yuan (Peking University), Chair
+Yi Ni (California Institute of Technology)
+Xiaoming Sun (Institute of Computing Technology, Chinese Academy of Sciences)
+Liang Xiao (Peking University)
+Yuan Yuan (Westlake University)
+Ruixiang Zhang (University of California, Berkeley)
+Fan Zheng (ICMAT–CSIC, Spain)
+Print (Opens in new window) Print
+Email a link to a friend (Opens in new window) Email
+More
+Share on WhatsApp (Opens in new window) WhatsApp
+Share on Bluesky (Opens in new window) Bluesky
+Share on Nextdoor (Opens in new window) Nextdoor
+Share on Threads (Opens in new window) Threads
+Share on Tumblr (Opens in new window) Tumblr
+Share on Telegram (Opens in new window) Telegram
+Share on LinkedIn (Opens in new window) LinkedIn
+Share on X (Opens in new window) X
+Share on Facebook (Opens in new window) Facebook
+Share on Reddit (Opens in new window) Reddit
+
+Share on Mastodon (Opens in new window) Mastodon
+Share on Pinterest (Opens in new window) Pinterest",False,4586
+"T7:body","T7","blog","High","Terence Tao","Department of Mathematics, UCLA","mathematician","https://www.math.ucla.edu/~tao/","yes","2026-12-03","day","https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/#body-0",21,"T7-000;T7-001;T7-002;T7-003;T7-004;T7-005;T7-006;T7-007;T7-008;T7-009;T7-010;T7-011;T7-012;T7-013;T7-014;T7-015;T7-016;T7-017;T7-018;T7-019;T7-020","3 December, 2026 in guest blog , opinion | Tags: AI | by Terence Tao
+[This is a guest post by Paul-Olivier Dehaye ( PersonalData.IO , Data.Foundation and Hestia.ai ). This blog post was initially written in a different file format and converted using AI.  Author AI disclosure: drafted with Claude (Anthropic) from my notes; revised and checked by me. The embeddings of that conversation now sit with Anthropic, and I will be asking for them. — T.]
+“If you don’t have an opinion on your own cognition, someone in Silicon Valley is going to come along and create one for you. And they’re going to say `Your cognition is the same as my embedding, and I can replace you with it’.” — Barry O’Reilly, talk of 1 December 2026
+
+Barry O’Reilly said this two days ago, in a talk on the philosophy of software architecture. It is not surprising that a software architect got there first. After all, software is cognition made explicit: the reasoning of its authors, written down so that a machine can carry it out. I only heard his sentence this week, but it unlocked something: a way of retracing my own life, my actions and my perspective as a mathematician. That is what I want to share here, today, with an audience of mathematicians.
+
+Today is 3 December 2026. Ten years ago to the day, the story that became the Cambridge Analytica–Facebook scandal broke ( original , English ). I had spent the year before researching it, it really exploded in March 2018, which led to a one day wipe off of over $100 billion off Facebook’s market value after its second-quarter results of 2018. For years, I kept on chasing the evidence, much of it with David Carroll , who used European data protection law to demand his own profile from a company that had built one without asking; part of that quest ended up in a Netflix documentary, The Great Hack . In October 2026, a New Mexico court ordered Meta to pay $25 billion in a case that traces straight back to it.
+
+I used to do number theory. I now spend my time helping people get their data back from platforms, through PersonalData.IO , a Swiss public-interest association for data protection rights that I founded: lately Uber drivers, whose data I use to reverse-engineer the algorithms that set their pay and their dismissals, feeding hundreds of labour lawsuits in France and class actions across Europe. Embeddings are not new to this work either. In 2021, during the Digipower investigation run with the Finnish innovation fund Sitra , I explained to EU parliamentarians and data regulators what their embedding data was worth, and helped them request their “world2vec” data (see Sitra’s final report ). The findings are in two technical reports ( one , two ; on world2vec, see p. 119 of the case studies report ). Together these define what we call the Digipower methodology: coached access requests, technical audits and collective analysis of what comes back. This post is about why mathematicians, of all people, should start doing the same thing with the AI systems they now think with.
+—  1. Seeing patterns, building scaffolds  —
+
+On 20 November, Levent Alpöge announced a proof of the Riemann Hypothesis, and of GRH for Dirichlet -functions, found with Claude. It came as a Lean archive of about 17 million lines in 175,187 files and a four-page note , not as a paper. The note is short enough that the most instructive thing in it is easy to miss: how the idea was built up.
+The architecture, as he tells it, is a descendant of Stepanov’s elementary proof of the Riemann Hypothesis for curves over finite fields. Stepanov builds an auxiliary polynomial vanishing to high order at every rational point; multiplicity is what turns a trivial bound into a square-root one. Over there is no obvious notion of multiplicity — Alpöge compares it to differentiating whole numbers. The replacement is a chain of theta lifts between totally definite unitary groups, , each lift standing in for one unit of multiplicity, with of order for a von Mangoldt sum of length .
+
+Alpöge built the argument progressively, drawing on his own knowledge, on Claude and on OpenAI’s published work. His route was to take two quite different ideas that both worked in a toy setting, most likely the function-field case, where Stepanov’s argument already settles the Riemann hypothesis, and combine them. He then steered the work to the situation over the integers that corresponds to that toy setting, and Claude did much of the work from there. One ingredient came from OpenAI’s Siegel-zero manuscript, which he saw as “Stepanov without multiplicity.” Over the integers the multiplicity has to come from somewhere else, and in his argument it builds up through a chain of theta lifts. A footnote in the same note sketches a short proof of Deligne’s bound for Frobenius eigenvalues, which others have since written out in full.
+
+So the proof was not one flash of insight. It came from seeing a pattern — Stepanov, in places where nobody had named him — and building a scaffold around it from whatever was at hand: his own background, Claude, OpenAI’s manuscripts. How much of it was inherited is now measurable: a preprint posted on 1 December examined 58 steps of the Lean proof and found an earlier documented technique behind every one of them. In 48, an earlier argument already performs the whole inference. The scaffold was wasteful at first. Seventeen million lines of Lean is not an elegant object, and Alpöge himself says he intends to explain and simplify it. But a scaffold does not need to be elegant to hold the building up while it is being built.
+—  2. Reasoning about reasonings  —
+There is a level above this way of working, and I think it is the real lesson. Alpöge was reasoning about reasonings: treating arguments themselves as objects that can be compared, classified and transported. That is exactly what Lean affords. Once proofs are data, you can search them, diff them, and ask which ones share a skeleton.
+
+This mode of thinking is not new. Grothendieck’s whole programme was about seeing the same argument in different places. But it was rarely valued as such, and it had a practical precondition: access to the raw material. To notice that a Siegel-zero argument is Stepanov in disguise, you need to have the argument in front of you, in a form you can work with.
+Getting that raw material has always meant fighting for it, usually without anyone being able to say in advance “this might be useful to you, or to me, later”. Preprints, seminar notes, correspondence, software : mathematicians built institutions (arXiv among them) precisely to win that fight. The same fight is now starting again, one level down.
+—  3. Your conversations are now raw material  —
+Many mathematicians have spent the past months thinking out loud with language models. Some are now in disputes with the platforms over credit and priority. I suspect most of them would very much like to see what the platforms see: the embeddings of their own conversations.
+
+An embedding is the platform’s internal coordinate for what you said. It places your thinking in the same space as everyone else’s. With your own embeddings over time, you could do a local analysis of the global understanding of your problem: where your questions sat relative to the field, when they drifted toward a region others were also exploring, which nudges from the model moved you there. It is a map of your cognition drawn by someone else, and you have never seen it.
+
+You could also hand that data to researchers in AI-and-mathematics. Pooled across a community, it would let them study how these companies are steering mathematicians toward particular conjectures and techniques. That is exactly what Uber drivers do with me. They do it as scientists. Paris drivers led by Brahim Ben Ali requested their data from Uber and analysed it with the open Digipower tools to reconstruct how their pay is calculated. They concluded that Uber’s algorithm computes their wages inaccurately. In 2023 the project received an Honorary Mention in the EU Prize for Citizen Science . Each driver’s data shows one trace; together they show how the algorithm reshapes the market of a whole city. The courts have accepted that drivers may pool their access requests for this purpose.
+
+This works well enough that Uber has noticed. Drivers’ requests now come back without their geolocation data, although Uber still holds it. Those coordinates are, in effect, the first two dimensions of the embedding Uber keeps of each driver, and the most important ones for reverse-engineering. Withholding them is the platform’s own admission of what the data is worth. The next step goes further. A new class action, now being built, turns partly on how Uber’s use of algorithms collided with the internal model that drivers and passengers had of how Uber works. Making that case means modelling their cognition: what they understood the platform to be doing, set against what it actually did, and even what Uber should have explained to each platform side. O’Reilly’s question about who holds an opinion on our cognition is already on its way to court.
+
+The fight has also had a price for Uber. With the French union FO-INV, I helped drivers file the access requests that uncovered the conduct behind three fines from the Dutch data protection authority, which leads on Uber in Europe. The first, of €10 million in December 2023, concerned drivers’ access to their data. The second, of €290 million in July 2024 , concerned transfers of drivers’ data to the US. The third, of €825 million in August 2026 , concerned fully automated deactivations of drivers’ accounts. In September FO-INV published a statement of support to mathematicians , offering to share the methods drivers forged against the platforms, and its leader Brahim Ben Ali told L’Humanité how the platforms’ capture of drivers’ data and know-how foreshadows what AI companies are now doing to mathematicians.
+—  4. My own request  —
+
+Nothing prevents anyone from anticipating. On 9 September, the day after OpenAI announced its Navier–Stokes blow-up result, I sent OpenAI a data access request ( documented here ). I asked for “a copy of all my personal data, including embedding values thereof”. Two days later I spelled it out: embeddings and other derived data, the logic linking my conversations to model training, and the history of my privacy and training settings. I will be making a similar request to Anthropic soon.
+I had a reason to care. Fifteen years ago my research was on partitions as a way to explain random matrix theory conjectures — joint moments of characteristic polynomials and their derivatives, which model moments of and its derivatives — and on peripheral questions linking partitions to other parts of number theory. Over the past six months I had returned to these ideas in conversations with ChatGPT and Codex. That is a small region of mathematics that is suddenly very close to the Riemann Hypothesis. I would like to know where, in their coordinates, my thinking sat.
+
+What came back was a partial export. The one-month deadline passed on 9 October with no notice of an extension. My letter to OpenAI’s Data Protection Officer went unanswered for almost four weeks. On 4 November a reply arrived under a new case number: it summarised OpenAI’s privacy policy and addressed none of the gaps. No embeddings, no inferences, no settings history, no word on whether my conversations were used for training. I am not the only one asking. Since the summer, several mathematicians who shared their work with OpenAI’s tools have asked whether it fed the company’s announced results, and say their answers did not address training. Among them, Tristan Buckmaster has said OpenAI’s Navier–Stokes approach followed the line he and Alpöge had been pursuing, partly in Codex sessions.
+—  5. Why they should hand them over  —
+
+Under Article 15 of the GDPR, anyone can ask a company for a copy of all personal data it holds about them. The company must answer within one month (extendable by two months in complex cases). I will not rehearse the whole legal case here. With colleagues, we have set out in a separate post the instruments, case law and regulatory opinions that apply across thirteen jurisdictions, from the EU and Switzerland to California, Brazil and South Korea. We distinguish user-level embeddings (representations of your interests, expertise or behaviour), content-level embeddings (of your conversations and documents) and model-level representations (what a trained model encodes about you). We think the first two should generally be accessible. The core of the argument:
+Inferences are personal data. In Nowak (C-434/16, 2017), the Court of Justice held that information can relate to a person through its content, purpose or effect, including opinions and assessments about them. A numerical representation does not stop being personal data because it is hard to read.
+
+A copy means a usable copy. In CRIF (C-487/21, 2023), the Court said the copy must be a faithful and intelligible reproduction of the data, if needed with extracts from databases.
+Trade secrets do not close the door. In Dun & Bradstreet Austria (C-203/22, 2025), the Court held that trade-secret claims must be weighed by a court or authority, not decided by the company alone.
+Pooling is legitimate. In April 2023 the Amsterdam Court of Appeal rejected Uber’s and Ola’s argument that drivers abuse their access rights by pooling them in a data trust, and ordered disclosure of the profiles used to manage them. This is case law I helped build, helping Aslam et al. make the initial requests.
+Outside Europe, California’s Attorney General has found that inferences a business generates internally about a consumer fall under the right to know ( Opinion 20-303 ). No authority has yet ordered an AI company to hand over raw embedding vectors. That is precisely what needs testing.
+The embeddings exist, they are about me, and I asked for them. The burden is on the company to justify withholding them.
+—  6. Escalating, two ways  —
+Yesterday I escalated on two tracks.
+
+The first is the obvious one: a complaint to the Irish Data Protection Commission, which leads on OpenAI’s European processing. I have little hope. On 4 November, two UN Special Rapporteurs — on the right to privacy and on the independence of judges and lawyers — publicly raised concerns with the Irish government about the independence of the DPC and the cost of going to court there. Since many large tech companies have their European base in Ireland, its decisions reach people across the EU. The DPC has rejected those concerns. The DPC has been a crucial obstacle to GDPR enforcement in Europe for years, as I have documented in detail .
+
+The second track is less obvious. I also sent a communication to the UN Special Procedures, addressed jointly to the Special Rapporteurs on cultural rights, on the right to privacy, on the right to education and on the right to development, and to the Working Group on business and human rights. Privacy is only one of the rights at stake. The core of the complaint is the right to take part in science (Article 15(1)(b) of the ICESCR, Article 27 of the UDHR), which the UN reads as covering participation in scientific work, not only enjoying its results. Next to it sits the protection of authors of scientific work. A researcher who cannot find out what became of their contributions cannot take part in the science now being built from them on equal terms. The full text is on PersonalData.IO’s forum .
+This is not a Geneva insider’s move. Special Procedures accept communications from any individual, group or organisation, anywhere, at no cost and without a lawyer. A professional community — a society, a department, a group of colleagues working on the same problem — can file one too. The rapporteurs have already shown they are watching this exact question.
+
+—  7. Have an opinion on your own cognition  —
+Ten years ago, the lesson of Cambridge Analytica was that a profile built without you can be used to steer you. The profiles of 2026 are more intimate: they are maps of how you think, built while you do mathematics. Alpöge’s proof shows how much can come from seeing reasonings side by side. Mathematicians are unusually well placed to understand what an embedding is, and unusually exposed to what it can do.
+
+So ask for yours. Send an access request to every AI provider you work with, and say plainly that you want the embeddings and other inferences derived from your conversations. Keep the replies. If they fall short, complain — locally, and if needed to the UN. If you would rather do this as a group, or want to pool what you get for research, PersonalData.IO’s Data4Scientists project applies the Digipower methodology to exactly that. It grew out of our work with Uber drivers and content moderators. We are now proposing to take Digipower international, as a citizen science experiment : the same access request, with a common text you can adapt to your own jurisdiction, sent to OpenAI and Anthropic by people in many countries, so that we can compare what each company discloses, where and to whom. Your embeddings stay yours: we publish only the method, anonymised statistics and the correspondence participants agree to share.
+If we do not form an opinion on our own cognition, someone else already has one.
+I told a longer version of this path, from Facebook to Uber to OpenAI, in a TEDxGeneva talk a year ago.
+Print (Opens in new window) Print
+
+Email a link to a friend (Opens in new window) Email
+More
+Share on WhatsApp (Opens in new window) WhatsApp
+Share on Bluesky (Opens in new window) Bluesky
+Share on Nextdoor (Opens in new window) Nextdoor
+Share on Threads (Opens in new window) Threads
+Share on Tumblr (Opens in new window) Tumblr
+Share on Telegram (Opens in new window) Telegram
+Share on LinkedIn (Opens in new window) LinkedIn
+Share on X (Opens in new window) X
+Share on Facebook (Opens in new window) Facebook
+Share on Reddit (Opens in new window) Reddit
+Share on Mastodon (Opens in new window) Mastodon
+Share on Pinterest (Opens in new window) Pinterest",False,18167
+"N11:Alvaro_Lozano_Robledo","N11","news","Medium-High","Alvaro Lozano-Robledo","Number theorist, University of Connecticut (per Nature)","mathematician","https://www.nature.com/articles/d41586-026-03196-8","from article","2026-10-07","day","https://www.nature.com/articles/d41586-026-03196-8#p18",1,"N11-000","The sheer number of papers posted at the same time is “staggering”, wrote Alvaro Lozano-Robledo, a number theorist at the University of Connecticut in Storrs, on the social-media platform X. “Why is OpenAI trying to solve hundreds of math problems to be released all at once?”, he added.",False,287
+"N11:Michael_Harris","N11","news","Medium-High","Michael Harris","Department of Mathematics, Columbia University","mathematician","https://www.math.columbia.edu/~harris/","check","2026-10-07","day","https://www.nature.com/articles/d41586-026-03196-8#p24",1,"N11-004","“I can’t bring myself to spend my time studying the outcome of this process, which I consider illegitimate”, says Michael Harris, a number theorist at Columbia University in New York City. “So I will not be reading these papers”.",False,229
+"N11:Kevin_Buzzard","N11","news","Medium-High","Kevin Buzzard","Formal proof verification, Imperial College London (per Nature)","mathematician","https://www.nature.com/articles/d41586-026-03196-8","from article","2026-10-07","day","https://www.nature.com/articles/d41586-026-03196-8#p30",1,"N11-006","In the weeks leading up to this release of preprints, OpenAI sought input from an ad-hoc committee of mathematicians called the Advisory Group on Mathematics and Artificial Intelligence. OpenAI says that it has followed the group’s advice, issued on 29 September , to release results without waiting for them to be checked — and, in some cases, made intelligible — by humans. Some mathematicians say that once a company has solved a problem, it should make that solution public at once. “It is wasteful to have humans working on theorems that have been proved,” says Kevin Buzzard, who works on formal proof verification using computer software at Imperial College London.",False,672
+"N12:Maksym_Radziwi_","N12","news","Medium-High","Maksym Radziwiłł","New York University (per Quanta)","mathematician","https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/","from article","2026-10-19","day","https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/#p10",3,"N12-001;N12-005;N12-009","The implications of even the more limited “quasi-RH” result are “staggering,” said Maksym Radziwiłł of New York University. “In a sense, the vast majority of consequences of RH already follow from quasi-RH.”
+
+As with many recent AI-generated results, both papers “are horribly written (in a way that would lead to immediate rejection at any mathematical journal),” Radziwiłł said in an email. “They fall short of the standard of exposition and clarity in our area by a wide margin.” And so mathematicians have set aside the 7/8 paper to focus on the 11/12 one, which seems to involve similar techniques and has similar consequences. “The reason why people look mostly at the 11/12 result is that it’s shorter,” Radziwiłł said.
+
+To Dunn and Radziwiłł’s surprise, a formula they had proved in 2021 became a crucial ingredient in the proof (along with the work of numerous other mathematicians). In retrospect, Radziwiłł said, mathematicians who study the branch of number theory that all this work belongs to were mistaken in thinking that their tools weren’t strong enough to resolve the quasi-Riemann hypothesis. They’d been convinced that proving it would require techniques from another branch of number theory entirely. The AI model’s “belief” that their tools might be enough was a crucial perspective. “That was a pretty bold belief to have!” Radziwiłł said.",False,1363
+"N12:Alexander_Dunn","N12","news","Medium-High","Alexander Dunn","Georgia Institute of Technology (per Quanta)","mathematician","https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/","from article","2026-10-19","day","https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/#p11",1,"N12-002","Moreover, contrary to what mathematicians had long expected, the proof didn’t need to introduce any new concepts — it instead unearthed hidden connections between old ones. “The proof is a surprising synthesis of well-known ideas,” said Alexander Dunn of the Georgia Institute of Technology.",False,291
+"N12:Michael_Rubinstein","N12","news","Medium-High","Michael Rubinstein","University of Waterloo (per Quanta)","mathematician","https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/","from article","2026-10-19","day","https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/#p39",1,"N12-007","For decades, Sarnak has argued that mathematicians should approach the Riemann hypothesis by considering the zeta function as just one member of a broader family of functions, and then proving statements about that family. “But it was not clear exactly how to do so, or which family to consider,” said Michael Rubinstein of the University of Waterloo.",False,351
+"N12:Peter_Sarnak","N12","news","Medium-High","Peter Sarnak","Department of Mathematics, Princeton University / IAS","mathematician","","check","2026-10-19","day","https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/#p45",1,"N12-010","Mathematicians are both frustrated and excited by OpenAI’s work. Sarnak, for his part, said in an email that he won’t be satisfied that it’s “a Theorem” until humans check and understand all the details. But “the general feeling is one of relief,” Radziwiłł said. There are scores of results across not just number theory but also geometry and theoretical computer science that the proofs of quasi-Riemann will, in a swift stroke, establish as mathematical truths.",False,464
+"N12:Will_Sawin","N12","news","Medium-High","Will Sawin","Princeton University (per Quanta)","mathematician","https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/","from article","2026-10-19","day","https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/#p49",1,"N12-011","Number theorists are skeptical that the result’s particular combination of techniques will let them take the 7/8 bound down to the tantalizing 1/2. “It seems most likely to me that once mathematicians have fully internalized the new methods and worked through their implications, we will still feel as far off from the full Riemann hypothesis as we were before,” said Will Sawin of Princeton. “But I am not certain of this.”",False,424
+"N13:Terence_Tao","N13","news","Medium-High","Terence Tao","Department of Mathematics, UCLA","mathematician","https://www.math.ucla.edu/~tao/","yes","2026-10","month","https://www.quantamagazine.org/update/167798/#p5",1,"N13-004","Then something surprising happened. Sergei Gukov , a professor at Caltech, and Terence Tao of UCLA, who has become an éminence grise at the junction of AI and mathematics, got the organizers of the Mathathon (mostly undergraduates) and some of the signatories on the open letter (largely graduate students) to start talking to each other. “Everybody involved wants to move mathematics forward, so actually there was less disagreement between them than might initially have been reported,” Tao said in an email.",False,510
+"N13:Jared_Duker_Lichtman","N13","news","Medium-High","Jared Duker Lichtman","Department of Mathematics, Stanford University","mathematician","","check","2026-10","month","https://www.quantamagazine.org/update/167798/#p16",1,"N13-008","When OpenAI released their 377 results on October 6, it was clear that many were major breakthroughs. But one stood out: a proof of the “quasi-Riemann” hypothesis, a weaker version of the Riemann hypothesis, arguably math’s biggest open problem. Though poorly written, the new proof is, according to Jared Duker Lichtman of Stanford University, “the most significant AI-for-math achievement so far, by quite a margin.”",False,418
+"N13:Johan_Commelin","N13","news","Medium-High","Johan Commelin","Lean FRO / Mathlib","mathematician","","check","2026-10","month","https://www.quantamagazine.org/update/167798/#p26",1,"N13-010","Furthermore, to verify a proof in Lean, one needs to translate the mathematical statement being proved into an equivalent statement in Lean code. “That’s not something that can be established automatically, it needs human experts to read the Lean code,” said Johan Commelin , the director of the Mathlib Initiative , which maintains a digital library of proofs that have already been formalized. Commelin added that though he has not confirmed this firsthand, “some of the formalizations [appear to] prove weaker statements than what’s claimed in the paper. Or only formalize parts of the result claimed on paper.”",False,614
+"N13:Jeremy_Avigad","N13","news","Medium-High","Jeremy Avigad","Director, Institute for Computer-Aided Reasoning in Mathematics (per Quanta)","mathematician","https://www.quantamagazine.org/update/167798/","from article","2026-10","month","https://www.quantamagazine.org/update/167798/#p29",1,"N13-013","Many mathematicians are exasperated. But certainly some are excited. “It’s clear that the OpenAI release includes major advances,” wrote Jeremy Avigad , the director of the Institute for Computer-Aided Reasoning in Mathematics , in an email. “We will learn a lot from the processes the mathematical community will develop to address the problem [of translating back and forth from Lean].” But perhaps the best that can be said of the papers at the moment is, as Daniel Litt of the University of Toronto suggests , that they be seen as “something like ‘research findings’ or ‘raw data’ at this point,” rather than as results in and of themselves. Which is, he notes, a “very unusual situation.”",False,693
+"N13:Ioannis_Tsiokos","N13","news","Medium-High","Ioannis Tsiokos","Software developer, Athens (per Quanta)","other","https://www.quantamagazine.org/update/167798/","from article","2026-10","month","https://www.quantamagazine.org/update/167798/#p65",1,"N13-026","On September 16, Ioannis Tsiokos , a software developer in Athens, shared a paper claiming to have successfully prompted GPT-6 Astra into coming up with a three-dimensional aperiodic monotile, which he has dubbed Chair44. “The 3D Einstein was found by Astra, not me,” Tsiokos wrote in an email, adding, “I have only understood the intuitive geometric argument of the proof, not the mathematics of it.”",False,401
+"N15:Thomas_Bloom","N15","news","Medium-High","Thomas Bloom","Department of Mathematics, University of Manchester","mathematician","","check","2026-10-14","day","https://www.sciencenews.org/article/math-human-ai-age#p11",3,"N15-000;N15-003;N15-006","“Exponentially exploding,” mathematician Thomas Bloom told me by phone, describing the flood of new results in his field. Little did he know that hours later, OpenAI was going to post 722 mathematical manuscripts an unreleased AI model had produced.
+
+The mathematical results that the AlphaProof Nexus system achieved are “not really at the top level of importance,” says Bloom, who wasn’t involved with the work. But that underscores the team’s more measured approach. Google DeepMind, he says, is “trying to be more responsible with the science,” while companies like OpenAI are using math to showcase their software. OpenAI’s papers and accompanying Lean proofs were entirely AI-generated, leaving it up to the math community to work out what’s useful or useless.
+
+Bloom doesn’t see math as a Silicon Valley–esque move-fast-and-break-things competition. I agree, and hope that curious people will continue to explore problems they care about, with AI helping rather than taking over. At the end of his post announcing the changes to his website, Bloom wrote something that makes me tear up every time I read it. I hope everyone, even the most enthusiastic AI users, can find the time for this type of work: “Be confused, be stuck, be inspired. Find a messy proof, then find a better one,” he wrote. “Get tired, get hungry, get into a flow state. Argue, laugh, give up, drink some coffee and attack it again. Be human. Let your brain be open.”",False,1445
+"N15:Swarat_Chaudhuri","N15","news","Medium-High","Swarat Chaudhuri","Google DeepMind / UT Austin (CS)","other","","check","2026-10-14","day","https://www.sciencenews.org/article/math-human-ai-age#p24",1,"N15-002","That’s why the vetting human mathematicians did for the DeepMind publication is so important. “The human mathematician has to really think through the problem and set goals for the system,” Chaudhuri says. And even if the system failed to finish a proof, its checked steps helped mathematicians focus on the remaining gaps. “Math is ultimately a human art,” Chaudhuri says. “The system enhances the human user’s insights, and the human user is able to guide the system with new ideas.”",False,485
+"N15:Andrew_Turner","N15","news","Medium-High","Andrew Turner","Plasma AI (CTO)","other","","check","2026-10-14","day","https://www.sciencenews.org/article/math-human-ai-age#p28",1,"N15-005","Not all mathematicians feel this way about AI. The technology is “making math more accessible,” says Andrew Turner, who wonders why a small group of mathematicians should get to decide how we solve problems. Turner, who studied math and physics and is Now CTO of the company Plasma AI, based in New York City thinks “math is becoming engineering.” And doing math with machines will allow people to “answer questions previously unfathomable.”",False,441
+"B4:body","B4","blog","High","Scott Aaronson","Department of Computer Science, UT Austin","other","https://www.scottaaronson.com/","rubric: theoretical CS — decide","2026-10-07","day","https://scottaaronson.blog/?p=10169#body-0",25,"B4-000;B4-001;B4-002;B4-003;B4-004;B4-005;B4-006;B4-007;B4-008;B4-009;B4-010;B4-011;B4-012;B4-013;B4-014;B4-015;B4-016;B4-017;B4-018;B4-019;B4-020;B4-021;B4-022;B4-023;B4-024","More Updates (Oct. 12): Jeffrey Ketchersid has used Claude Code agents to show that BusyBeaver(10) exceeds Graham’s number , beating the previous best result that BB(13) does so.
+In response to my request, a couple days later Jeffrey also used Claude agents to show that the value of BB(335) is independent of ZFC , improving the best previous result from Andrew Wade that BB(393) is.  Recall that the first result in this direction, by me and Adam Yedidia a decade ago, only showed an independence result for BB(8000).
+Meanwhile, among the many reactions to the mathocalypse, friend-of-the-blog Kunal Marwaha advocates that we become stewards of a “world mathematical commons.”
+Updates (Oct. 9): To address some questions that keep coming up…
+
+No, I’m not aware of any direct practical implications of any of these results. I certainly don’t expect the O(n log 0.9999999999999 n)-time Fourier Transform algorithm to get practically deployed anytime soon! But anyone who harps on this, simply doesn’t understand what mathematical progress looks like, or how it eventually pulls the rest of science and technology and human civilization with it. If and when the relevant human mathematicians understood the clever new ideas in all 372 of these papers, I have no doubt that they’d be able to use the ideas to do all sorts of new things, and that some of those things would have practical value. That’s yet another reason to try to keep human understanding at the center of our enterprise—unless, of course, you’re happy to outsource the task of understanding and applying the ideas to AI models as well.
+
+Meanwhile, something calling itself the Association for Human Mathematics put out a statement condemning OpenAI for its release.  The statement included a sentence that’s since been widely mocked on social media: “Mathematicians did not ask for this work to be done.”  (Imagine G. H. Hardy saying to Ramanujan, “who asked you to prove all these bizarre new identities?”)
+If it wasn’t clear, the members of AHM speak for themselves, not for the math community as a whole.  For my part, I think the math and CS theory communities should absolutely hold the AI companies’ feet to the fire to behave better, both within our little domains, and (much more consequentially) in pacing AI progress, figuring out alignment, and preventing a catastrophe for our whole civilization. So I’m glad that our communities have increasingly been doing that, and I hope to have played a tiny part.
+
+At the same time, I regard the position “no one should spoil our fun by solving our open math problems using AI models” to be totally untenable. It offers no argument for why refraining would be in the broader public interest—as opposed to various mathematicians’ narrow career interests.  It violates the core principle that math problems are there for absolutely anyone (yes, even a hated corporation) to try to solve.  And of course, it’s not enforceable anyway, in a world where these capabilities will rapidly diffuse to anyone with a GPT or Claude subscription.
+We will need to adapt to this new world.
+… then they came for Navier–Stokes and I said nothing because I never worked on Navier–Stokes. But when they came for RL vs. L I realized that things are serious
+… then they came for Navier–Stokes and I said nothing because I never worked on Navier–Stokes. But when they came for RL vs. L I realized that things are serious
+–friend-of-the-blog Omer Reingold (shared with permission)
+
+Last night my 9-year-old son was taunting my wife, complexity theorist Dana Moshkovitz , as follows: “mommy, I heard you got cooked ! I heard that a robot solved the math problem you worked on for your whole career! OOF!”
+While my son was being a brat, he also wasn’t wrong. Whether you’re thrilled, depressed, angry, or whatever else about it, yesterday was surely one of the biggest days in mathematical history. And yes, among the 372 huge results released yesterday by OpenAI , on the recommendation of its advisory group of Timothy Gowers, Edward Witten, and other distinguished mathematicians, was a proof of Subhash Khot’s Unique Games Conjecture (UGC) , a statement that my wife has worked toward proving for the entire time I’ve known her. (The UGC implies that a whole slew of optimization problems really are NP-hard, even if you just want an approximation that’s slightly better than what you get from semidefinite programming relaxation, which is one of our main tools.)
+
+Or at least, we’re pretty sure that it’s a proof! There’s a Lean certificate , as there are for some of the other 372 breakthrough results (not all of them). But it also appears that no human has understood just about any of these proofs yet; the race to do so has just started. If you want an on-the-ground sense of what that race is going to be like, here’s some of what Dana texted me last night:
+
+It feels like something written by someone who’s on psychedelics. So much unclear and doesn’t make sense. Lots of name dropping of previous work without discussing why it can be used despite impossibility results Basically the paper is so horribly written that it’s impossible to read it without AI help I asked Astra for reasonable completeness and soundness claims of the noise gadget and it gave them by combining claims from all over the paper They also have direct optimal NP hardness of approximation proofs for the main applications of the UGC (Max Cut and all CSP) that bypass the UGC. The UGC proof invents a completely new bizarre code with a noise test. It’s some crazy recursive construction. It’s not the long code, not the short code – some alien craziness I still think that there maybe is a proof that uses the half space code (which is natural) The citations are often irrelevant and confusing A possible future is a math world that’s heavenly if you have vision/creative ideas that AI could help check and implement. And of course there’s a lot for us to learn from the aliens
+
+It feels like something written by someone who’s on psychedelics. So much unclear and doesn’t make sense. Lots of name dropping of previous work without discussing why it can be used despite impossibility results
+Basically the paper is so horribly written that it’s impossible to read it without AI help
+I asked Astra for reasonable completeness and soundness claims of the noise gadget and it gave them by combining claims from all over the paper
+They also have direct optimal NP hardness of approximation proofs for the main applications of the UGC (Max Cut and all CSP) that bypass the UGC.
+The UGC proof invents a completely new bizarre code with a noise test. It’s some crazy recursive construction.
+It’s not the long code, not the short code – some alien craziness
+I still think that there maybe is a proof that uses the half space code (which is natural)
+The citations are often irrelevant and confusing
+A possible future is a math world that’s heavenly if you have vision/creative ideas that AI could help check and implement.
+And of course there’s a lot for us to learn from the aliens
+
+If you’re wondering what emotions Dana is feeling—well, probably all of them!  Even while a central career aspiration has fallen to a robot, there are at least two mitigating factors for her. First, she can feel vindicated that the UGC was true after all, something she never doubted even while many of her colleagues did! Second, all of us in math and theoretical computer science and mathematical physics, at least those who cared about solving crisply-stated problems, are now in the same boat.
+Besides the Unique Games Conjecture, here’s a small sampling of the treasures from Aladdin’s cave that I’ll probably be paying the most attention to over the coming weeks:
+L=BPL (i.e., probabilistic logspace and deterministic logspace are the same thing), one of the great derandomization conjectures short of P=BPP.  Though its truth was never in serious doubt, there was a whole subcommunity focused on proving this.
+The Fourier Transform and integer multiplication in less than O(n log n) time, breaking a barrier that had stood since the 1960s.  The new running time, if you’re curious, is O(n log 0.9999999999999 n), give or take some 9’s.
+
+Positive solution to the Unitary Synthesis Problem , which Greg Kuperberg and I posed back in 2007. For every n-qubit unitary transformation U, there exists a classical oracle A such that U can be implemented in quantum polynomial time with access to A. This is the opposite of what most of us expected, and could have implications for e.g. the computational problem of decoding Hawking radiation from a black hole and many other problems in quantum complexity theory— if we had an efficient way to construct the oracle A, which this paper doesn’t give.  ( Added: Here’s a beautiful blog post by friend and colleague Dakshita Khurana about the years she spent working on this problem—unlike me and most others, she believed correctly in a positive answer to it—and her current feelings as she works through the AI’s proof.)
+Parity is not in QAC 0 , one of the great questions of quantum complexity theory since 1999 that many of my colleagues had been closing in on.
+
+Nearly 4 th -power separation between randomized and quantum query complexity for total Boolean functions .  A favorite problem of mine since 1998 (!), when we knew only that the optimal separating exponent was between 2 and 6.  For the past few years, we knew it was between 3 and 4.  So, this finally closes that story.
+A superquadratic separation between sensitivity and block sensitivity.
+Area law for 2D gapped Hamiltonians .   One of the main open problems in Hamiltonian complexity.
+Matrix multiplication in n 9/4+o(1) time —a rational exponent for once (!), and via a completely different approach than was used for O(n 2.373 ) and so forth
+Ω ( n 3 ) \Omega(n^3) lower bound on the determinantal complexity of the permanent , improving the previous best bound which was quadratic.
+A randomized polytime algorithm to approximately count the number of perfect matchings in a general graph, as well as a randomized nearly linear-time algorithm for finding a maximum matching in such a graph
+A deterministic polynomial-time algorithm for factoring polynomials over prime fields, with no need to assume GRH.
+
+Uncomputability of solving polynomial equations over the rational numbers —this was arguably the biggest open problem in computability theory (note that uncomputability of solving Diophantine equations, i.e. polynomial equations over the integers , was proved in the 1970s, giving a negative answer to Hilbert’s 10th Problem)
+Any of the above, alone, could easily have been “result of the year” in some area (and in some cases, like Unique Games and L=BPL, in all of CS theory). And there’s a lot that I’ve left out—feel free to share in the comments whatever is making your eyes bug out! There are equally astounding wonders in number theory, combinatorics, algebraic geometry, analysis, and pretty much every other area of math, most of which I’ll never understand, although I’ll note that it includes partial progress toward the Riemann hypothesis and the Hodge Conjecture (retracted because of a sign error!) and the Birch-Swinnerton-Dyer Conjecture (i.e., the majority of the remaining Millennium Problems).
+
+We can take solace in what’s missing from the list. P≠NP isn’t there, nor even P=BPP or NEXP⊄P/poly, and surely not for lack of trying. Apparently the greatest open problems of theoretical computer science are indeed pretty hard!
+Oh, lest I forget: one day before the OpenAI dump, meaning Monday evening, Virginia Williams and Josh Alman posted an arXiv preprint that solves the 3SUM problem in O(n 1.9992 ) time, and the All-Pairs Shortest Paths problem in O(n 2.9995 ) time, refuting half-century-old conjectures that the correct answers were n 2-o(1) and n 3-o(1) respectively.  In this case, it wasn’t an OpenAI model that supplied the crucial idea; it was an Anthropic one!  But Anthropic then took a different approach from OpenAI: rather than post the undigested solutions to the world, it gave Virginia and Josh the opportunity to write and announce a digested version in exchange for compensation.
+
+These have emerged as the two main models for communicating AI math breakthroughs, and they both have strengths and weaknesses.  The “OpenAI model” sets up a crazy race among humans to digest and explain a messy AI proof (work that could easily be some combination of thankless, barely-credited, competitive, and unfun), while the “Anthropic model” puts a private company in the position of picking and choosing which human mathematicians get to be the emissaries of the AI.  Dunno, what do you guys think?
+
+For those who are wondering: apparently, the AI model that produced all these wonders was not bespoke contraption of 10,000 agents burning millions of dollars worth of compute, as was used for example to construct a finite-time blowup for the Navier-Stokes equations.  Instead, it was simply the latest internal OpenAI model—one that might be released to paying ChatGPT customers within the next couple of months, depending on the recommendations of OpenAI’s safety board!  (My 9-year-old son: “Oh they definitely shouldn’t release that.  If it could solve all those math problems, it can’t possibly be safe.”)  Apparently they used about 3 hours of GPT-Pro level compute on average per problem solved.
+Also, if you were wondering: apparently they tried the model on about 4,000 problems. So, right now it “merely” solves ~10% of the longstanding open mathematical problems that it’s asked about, the problems that whole communities have spent years on, after a single 3-hour attempt on them.  (An earlier version of this post said 8,000 problems and ~5% success rate, but commenters since corrected me.)
+
+I’ve been glad to see the CS theory community rising to the occasion. At the Simons Institute in Berkeley, here at UT Austin, and elsewhere, I’ve hearing stories of researchers rushing to pore over the manuscripts and make sense of them and explain them —because what else do we do? How else do we continue the craft to which we’ve devoted much of our lives?
+If you want some sense of what things feel like now in math, imagine a hunter-gatherer who’s spent his entire life learning to survive deep in an unforgiving rainforest, then a giant resort hotel springs up right next to him with a helipad and heated pools and AirBnBs, and without missing a beat, the hunter-gatherer says: “alright fine, so now my new job is to run wilderness retreats for the tourists, or something.”
+In Quanta magazine, Jordana Cepelewitz attempted a different metaphor :
+
+It’s as if you were teleported to the peak of a tall mountain. Surrounded by fog, you have no idea where you are, or what’s around you. You do not know how your mountain connects to others, and you have no equipment to help you explore, no way to help someone else join you. If you had climbed the mountain yourself, you would have experienced how the human body adapts to altitude and changes in oxygen levels. You might have had to invent tools to navigate, to climb steep cliffs, or to make a shelter. You might have encountered a fellow explorer, gotten lost together in a hidden valley, and found a plant that could be turned into a life-saving medicine.
+Instead you’re perched on the peak but in the dark, while the maker of the teleportation machine tells you that it can explore the wilderness better than any human.
+
+For any one of these mountains, if we care enough, I feel optimistic that we can do as we always have: clear the fog and figure out the path, except now using the teleportation machine to help guide us.  The bigger challenge will be to nurture a community that still cares about the heroic adventure of finding the paths up these mountains in the world with the machine.  (Oh, and I think one place where the metaphor breaks is that we still do have each other, as much as we ever did before!)
+Experience has shown that, even now , there will still be people explaining in patronizing tones why none of this is real and none of it counts.  If such people were capable of being impressed by anything that happens in the empirical world, of updating on anything , they would’ve already been impressed and already updated several years ago, long before things had reached the point of an actual Mathocalypse.
+
+So, they’ll say, maybe the alleged solutions are not solutions at all, but just “AI slop.”  Or maybe none of the 372 well-known open problems that were solved were real math problems, they were all just glorified contest puzzles and trivialities.  (After all, there’s still no Riemann Hypothesis!)  Or maybe the entire 4000-year-old discipline of mathematics needs to be jettisoned: turns out that it was all just puzzle-solving and trivialities; all that’s different is that now the triviality stands unmasked.  In any case, what really matters is that the true inner sanctum of human creativity hasn’t been breached and probably never will be, and also, that Sam Altman and Dario Amodei are contemptible little nerds.
+
+If you’re still a proponent of that doomed worldview, still aboard the sinking ship, I encourage you in the strongest possible terms to read yesterday’s other great contribution to AI discourse, besides the OpenAI Mathocalypse dump: namely, Scott Alexander’s open letter to Steven Pinker .  I feel some responsibility for this, as the person who first introduced Steven Pinker to the existence of the rationalist community, and who also first introduced Steven Pinker and Scott Alexander to one another (they had both been fans of each other’s writing).  And now Scott is challenging Steve to a literal duel, with guns!
+For whatever it’s worth: Steve is a lifelong intellectual hero of mine, just as he is for Scott, and I also have to privilege of calling Steve my friend.  But I found Scott’s post to be one of the most devastating rejoinders to anything that I’ve ever read.  And I thought Scott’s conclusion was exactly right: when it comes to AI risk, Steve’s great challenge is now to accept and start using a more “Pinkerite” epistemology.
+
+Last night, while I should’ve been poring over some of OpenAI’s hundreds of papers and/or writing this post, I decided to spend some time with my kids instead.  They wanted a movie night, so I suggested something they’d never seen before (and that I hadn’t seen for decades), and that seemed chock-full of no-nonsense, practical guidance for the world in which they’re going to grow up: Terminator 2 .
+Update: As several people have pointed out, cryptography is a subfield that’s extremely conspicuous by its absence from OpenAI’s list of 376 papers!  But my sources tell me that the AI companies have now started, gingerly and discreetly, investigating whether their latest internal models can break important cryptographic protocols and primitives.  If they can , then it would certainly be nice to get ahead of things before the rest of the world figures out the same.
+Another Update: The statement put out the Advisory Group on Mathematics and Artificial Intelligence is very carefully phrased, neither endorsing nor condemning what OpenAI did, and is worth a read:
+
+As announced a few weeks ago, OpenAI has released a large collection of mathematical results generated by an internal model, reporting solutions to hundreds of open questions. This is an important event for mathematics, with consequences both for mathematics and for the mathematical community that extend far beyond the individual results. AGMAI’s advisory role should not be interpreted as a judgment of the impact of these results or an endorsement of the process by which OpenAI obtained them. We do not speak on behalf of the entire mathematical community, and only the mathematical community can undertake the assessment that is needed. Making this work public is a first step. This release is the beginning, not the completion, of the process of human understanding and the incorporation of the work into mathematical knowledge. At the same time, the future of mathematical research cannot consist only of understanding results produced by AI labs. Mathematicians must be able to formulate their own questions, develop their own approaches, and explore directions that have not been selected as examples of an AI system’s capabilities. Equitable access to powerful research tools and adequate computational resources are essential to that freedom. We reaffirm our published recommendations on responsible release. We have discussed them with OpenAI and appreciate the company’s willingness to engage. While we consider these discussions constructive, it is ultimately up to the mathematical community to assess the extent to which our recommendations were followed successfully, and whether there are others we should suggest. We remain committed to engaging with any frontier AI lab on these questions and have already been in contact with several of them.
+
+As announced a few weeks ago, OpenAI has released a large collection of mathematical results generated by an internal model, reporting solutions to hundreds of open questions. This is an important event for mathematics, with consequences both for mathematics and for the mathematical community that extend far beyond the individual results.
+AGMAI’s advisory role should not be interpreted as a judgment of the impact of these results or an endorsement of the process by which OpenAI obtained them. We do not speak on behalf of the entire mathematical community, and only the mathematical community can undertake the assessment that is needed.
+
+Making this work public is a first step. This release is the beginning, not the completion, of the process of human understanding and the incorporation of the work into mathematical knowledge. At the same time, the future of mathematical research cannot consist only of understanding results produced by AI labs. Mathematicians must be able to formulate their own questions, develop their own approaches, and explore directions that have not been selected as examples of an AI system’s capabilities. Equitable access to powerful research tools and adequate computational resources are essential to that freedom.
+We reaffirm our published recommendations on responsible release. We have discussed them with OpenAI and appreciate the company’s willingness to engage. While we consider these discussions constructive, it is ultimately up to the mathematical community to assess the extent to which our recommendations were followed successfully, and whether there are others we should suggest. We remain committed to engaging with any frontier AI lab on these questions and have already been in contact with several of them.
+
+This entry was posted
+												on Wednesday, October 7th, 2026 at 1:57 pm						and is filed under Announcements , Complexity , Quantum .
+						You can follow any responses to this entry through the RSS 2.0 feed.
+
+													You can leave a response , or trackback from your own site.",False,23060
+"B4:author_replies","B4","blog","High","Scott Aaronson","Department of Computer Science, UT Austin","other","https://www.scottaaronson.com/","rubric: theoretical CS — decide","2026-10-07","day","https://scottaaronson.blog/?p=10169#comment-2041062",54,"B4-026;B4-039;B4-040;B4-042;B4-051;B4-054;B4-056;B4-063;B4-074;B4-082;B4-083;B4-091;B4-094;B4-095;B4-097;B4-099;B4-115;B4-116;B4-118;B4-121;B4-133;B4-139;B4-142;B4-154;B4-156;B4-223;B4-228;B4-251;B4-260;B4-262;B4-263;B4-289;B4-290;B4-291;B4-292;B4-293;B4-294;B4-295;B4-296;B4-297;B4-298;B4-300;B4-311;B4-312;B4-313;B4-314;B4-318;B4-331;B4-340;B4-342;B4-343;B4-344;B4-348;B4-349","Additional commentary from Dana on the UGC proof:
+* Addendum: Upon further inspection, the proof constructs a completely new tree-based code that somehow has a noise test with properties similar to that of the short code.
+
+DavidM #10: Oh sorry, someone in my research group told me that had been made public!
+I’m headed to the airport right now — as it happens, headed to Vancouver, to give a talk at UBC about the AI Mathocalypse!  A talk that I’ll now need to edit on my way there, given all the developments since I last gave the talk last week. 🙂
+So, can anyone find a source for the 3-hour claim?  If not, I’ll edit the post to remove it.
+
+Tristan #12: LOL!  That was a delightful parody (at least, I assume it’s a parody) of what I’ve now heard dozens of times in earnest.
+
+Ivo #13:
+Yes, that’s certainly a sense that I have.
+It’s funny, some of my colleagues were saying “but we can’t just write papers saying ‘we asked an LLM and here’s what it told us!’  That’s not research!  That’s trivial!”
+I replied, “what do you think papers are in every experimental science?  We went out into a field and here’s what insects we found there.  We asked undergrads to take a survey and here’s what they told us.  Etc.  We’ll just need to get off our high horse about it!” 🙂
+
+Seb #24: Yes, also in the areas that I know (complexity theory and quantum information), there are many, many of these problems that looked in reach for humans and that humans were maybe even closing in on.
+My own feelings have been all over the place, because it’s extremely important for me to preserve a thriving human mathematical community, but it’s also extremely important for me to preserve the ideal that our problems are open to absolutely anyone … even if they’re an “evil corporation”! 🙂
+
+Ali #28: This is exactly what the guest post that I hosted a few weeks ago was trying to grapple with!
+I think that the STOC/FOCS community will either adapt or die.  Right now I see tremendous will to adapt, and if things stayed kind of how they were now, I’m optimistic that we would adapt.
+Then again, of course it’s also conceivable that not only we but everyone else dies.
+
+Something extraordinary:
+For most of our marriage, I was the one who talked to the crazy rationalists and doomers who were obsessed with AI, while Dana wanted nothing to do with the subject.  Over the past four years, I became something of a rationalist myself, and went to work at OpenAI for a while, and started regularly using GPT, while Dana did none of those things.
+Just now, however, Dana tells me that she’s been asking Astra all day to explain the new proof of the UGC to her and it’s been doing an amazing job and she’s starting to understand the construction. She’s adapting incredibly quickly to what’s already the new way of “doing” math and CS theory!  Meanwhile, who knows when I’ll get around to understanding a single one of these Mathocalypse proofs? 🙂
+
+Gary Drescher #35: Alas, I can’t definitively rule that out, not until all the kernel bugs in Lean have been convincingly fixed!
+But I consider it extremely low probability, firstly because Boaz Barak and others who I trust have looked at the chains of thought (some of which I believe are on the GitHub!) and found no signs of such a thing, and secondly because at least in the areas where I’m expert, the techniques in the papers seem very commensurate with the problems being solved (unlike with the amateur/crackpot papers I regularly receive).
+Anyway, at least for the most important of these problems, humans will soon read and understand these things and then we’ll know one way or the other!
+
+Mindy Lopez #47: I’m not sure whether you meant your comment as an accusation against this blog and its readership in particular—but if so, I’d rather be artists’ allies than their enemies, and I contest the charge of hypocrisy!  Three points:
+(1) Like most of the rationalists, I’m extremely worried about what effects powerful AI will have on our world, and am the opposite of a “full steam ahead, just ask how, don’t ask why” accelerationist AI-bro.
+(2) Having said that, if powerful AIs exist at all, I don’t think it’s either feasible or advisable to prevent their use to solve mathematical research problems, just like it wasn’t feasible or advisable to prevent their use to create visual art.  In both cases, we will need to adapt.  It will be a huge challenge for our whole civilization, and certainly for the communities that care about these crafts.
+(3) If we don’t want much vaster disruption than we’re seeing right now, an excellent goal would be an international agreement to prevent a recursively-improving superintelligence from coming into existence, until we understand much more about how to align it with human values.
+
+Phillip Harris #57: You’re going to … close your eyes and relax for ten years ?  I guess it’s good that you have that luxury! 😀
+
+BasicQuestion #49:
+Yes.  Virgi and Josh’s paper (if you read it) says explicitly that SETH is unaffected and is still open.
+
+kamil #63: You’re absolutely right, the giant mushroom cloud where “mathematical research as we knew it” used to be doesn’t necessarily mean that messier empirical domains will soon be covered by similar mushroom clouds.  (Well, except for driving, translation, parts of medicine, and all the other domains where the capability clearly already exists and it’s just a question of diffusion.)
+But—how do I put this?—it certainly doesn’t mean that those messy domains won’t be covered by giant mushroom clouds either!  You should take the possibility extremely seriously!
+
+anon- #68: If I had to guess, some combination of
+(1) Navier-Stokes was quite hard even by the standards of these problems, (2) they wanted to solve Navier-Stokes specifically , rather than throwing their agents at thousands of problems and solving “only” 5% of them, and (3) their standard internal models have significantly improved even just since the summer, when they did Navier-Stokes.
+
+Julian #66: I actually wanted to attend our synagogue’s October 7 commemoration, but as I mentioned in a comment above, I’m now en route to Vancouver to give a scheduled talk at UBC.
+From everything I’ve read, the situation in Canada has significantly deteriorated for Jews, but I’m nevertheless looking forward to a wonderful visit with friends and colleagues old and new, and to spreading the word in person about the Mathocalypse (what other talk could I possibly give right now?).
+In the meantime, you and others might be interested in the Babylon Bee’s coverage of Mayor Mamdani’s somber October 7 commemoration.
+
+Ali #72: Some faculty might become reluctant to take students, yes.  (Here in the US, that will not be “merely” because of the mathocalypse, but also , more immediately, because of Trump’s hollowing out of the NSF and other basic research agencies, at the exact moment when we might want more human hands at the wheel of this accelerating AImobile… 🙁 )
+On the other hand, other faculty will want to forge ahead, training students as best they can for this new world.  If I had to guess, that will involve a combination of (1) massive interaction with AI tools to discover and explain new mathematics, plus (2) still learning lots of things the old-fashioned way—because otherwise, we’ll no longer have any human minds capable of doing (1).
+
+PR #74: I’m sure others can add much more info, but as I understand it, there were two separate initiatives:
+(1) To attack Navier-Stokes and a few other marquee problems using massive computing power (I haven’t read what success rate that had—50%? really?), and then later,
+(2) To attack a giant list of ~8000 problems, but using much less computing power for each of them (this is what apparently had the 5% success rate).
+
+Jason #88:
+ROFL.  Why didn’t anyone ever think to say to Andrew Wiles, “forget about Fermat’s Last Whatever, tell us about all the math problems you couldn’t solve”?
+Anyway, my prediction in this post was exactly right.  No matter what AI does, no matter what happens in external reality, cope springs eternal in the self-satisfied Internet commenter’s breast.
+
+DR #90: See #91.  Taking an entity that just solved 376 major open math problems in a few weeks — an event unparalleled in human history — and pooh-poohing it because of the thousands of problems it didn’t solve is batshit insane.  You don’t need to like Sam Altman — I wouldn’t even complain if you called him a “reckless, lying techbro who might get everyone on earth killed,” or something like that.  But I’m begging you to understand the magnitude of what just happened and is going to happen.  Like many others, you’ve blinded yourself with an ideological prior that even the most staggering evidence can’t overcome, and it’s rendered you totally impotent to understand and respond to what’s happening.
+
+Andy #93:
+(1) Einstein and Gödel and Gauss and Shakespeare “merely filled out some points in the convex hulls” of everything that came before them, if you take an expansive enough view of what those convex hulls actually were.  What a pathetic piece of cope.
+(2) Dana tells me she now mostly understands the proof of the UGC, and is amazed by the new ideas in it, and wants to give talks about it soon.  So, maybe people can listen to that and then lecture her on how it’s “just a point in the convex hull” of the ideas that she’s worked with for 20 years! 😀
+
+Bruno #96: An inexcusable omission!  I was rushing to get the post out; will add tomorrow morning.
+
+Igorko #104: ! ! ! WHAT A DIABOLICAL PLAN ! ! !
+Those OpenAI people must be twirling their mustaches with glee.
+Except: Weren’t people going to upload their data anyway , without the need to fake 376 breakthrough results?  If the proofs were intentionally fake, wouldn’t that eventually get discovered and wouldn’t it be a big scandal for OpenAI?  If they’ll eventually be able to produce genuine proofs, given enough training data, what makes it implausible that they can already do so now, given the vast amount of training data they already have?
+Most importantly: if it turns out these proofs are valid after all — a question that will get definitively answered before long — will you ever admit you were wrong, or like Tucker Carlson, will you just move on to some other conspiracy theory?
+OK fine, I already know the answer to the last one.
+
+Chris #114: Right now, I’d say it’s closer to a normal first year math graduate student who happens to know every existing published technique and can apply them to arbitrary new domains, and can do for thousands of problems in a few weeks, with unlimited motivation and persistence … which is fucking incredible .  If such an entity were human, even 100x slower, his or her name would be talked about with those of Euler or Erdös.
+Remember that this is where it’s gotten in 4 years from struggling with basic arithmetic.  And it clearly already has mathematical creativity exceeding 99.999% of humans’.  Whether it can exceed the mathematical creativity of the greatest human mathematicians to have ever lived, I agree remains an open question.
+
+Some nobody #117: Thank you so much!
+I think the math and CS theory research communities should absolutely hold the AI companies’ feet to the fire to behave better, both within our little domains, and (much more consequentially) in pacing AI progress, figuring out alignment, and preventing a catastrophe for our whole civilization.  So I’m glad that our communities have increasingly been doing that, and I hope to have played a tiny part.
+At the same time, I regard the position “no one should solve open math problems using AI models, so as not to spoil our fun” to be totally untenable.  It offers no argument for why refraining would be in the broader public interest (as opposed to various mathematicians’ narrow career interest), it violates the core principle that math problems are there for absolutely anyone (yes, even a hated corporation!) to try to solve, and as you point out, it’s not enforceable anyway, in a world where these capabilities will rapidly diffuse to anyone with a GPT or Claude subscription.
+We will need to adapt to this new world.
+
+UncleWiggley #124:
+Aha, THERE’S the crucial insight we’ve been missing this whole time!  Why didn’t it occur to any of us to use AI as a tool for our research?
+Oh wait.  That’s exactly what most of us have been doing, since pretty much the minute these tools were available to us. 😀
+
+Ted #129: Oh wow, no I hadn’t seen!  Underscores just how important it is for human mathematicians to go through and understand these things.  If I had to place a bet, most of these will stand but this isn’t the last one that will have some bug and need to be retracted … just like with human papers!
+
+Alex Meiburg #179: Thanks, fixed!!
+Will work my way through the pile of other comments on my way back to Austin from Vancouver!  (And then I could start working my way through the even bigger pile of OpenAI papers themselves… 🙂 )
+
+Daniel Reeves #203: I think I like how “mathocalypse” puts slightly more emphasis on the “math” part, relative to the “apocalypse” part … but to each their own! 🙂
+
+boris #226: Yes, it harvests the entire past and present of human mathematics as input—as human mathematicians do as well, or try to.  It then produces proofs of quasi-Riemann and Unique Games and L=BPL and so on as output, as no human mathematician managed to do.
+I’d tell you to end the cope, and join those of us doing our best to build a future for human mathematical research given the reality of what’s happened, and will continue to happen, even supposing you succeeded at shutting down OpenAI or any other specific company.  But if you were capable of updating, presumably you already would have.
+
+Jane B. #229: Are you seriously asking me to believe that human mathematicians happened to be right on the cusp of solving, not just one or two, but all 372 of these major open problems —and they entered their work on all these problems into ChatGPT, and then OpenAI simply stole all the human solutions?
+That is a lunatic conspiracy theory , and you are a lunatic if you think it deserves any response other than laughter.
+Yes, I do strongly recommend that people using ChatGPT (or other LLMs) turn off “Help us improve the model for everyone” if they haven’t done so already, if they use it for anything at all sensitive.  But even if every mathematician in the world had done so, it would’ve almost certainly made little difference.  Enough cope.  Enough conspiracy theories.  Face reality.
+
+Tom Laredo #231: From where I stand, it’s not that I’ve become any likelier to make condescending digs in response to a given comment — rather, it’s that my comment section was increasingly taken over by arrogant ignoramuses who richly deserve such digs.  I still remember when participating in this comment section was fun, a chance to engage in Socratic dialogue and tell jokes and clarify my disagreements with friends and colleagues and readers around the world.  Now it’s more often a grim obligation, fending off commenter after commenter who considers me the epitome of whatever they hate, and who couldn’t care less about my arguments.  It’s like, do you think Geoffrey Hinton and Yoshua Bengio and Ilya Sutskever are all fanboys who’ve been bamboozled by industry hype?  If you don’t, then don’t dare say that about someone whose positions are extremely close to theirs.  Those who enjoy this comment section should be grateful that I leave it open at all.
+
+Jane B. #237: Those of us who care about the future of humanity should absolutely hold the AI companies’ feet to the fire.  We’ll have more success if we do so on the basis of reality rather than nutty conspiracy theories.
+I have zero equity in OpenAI and no plans to go back there, after I finished my leave in their now-defunct Superalignment team.
+You are permanently banned from this blog.
+
+Bjørn Kjos-Hanssen #53:
+I confess I never understood why the rigidity of the Turing degrees was such a huge deal—maybe you or someone else could explain it to me?  Hilbert’s 10th over Q blended number theory with computability in a way that many, many mathematicians and computer scientists could find fundamental and accessible.
+
+Pete #61:
+Sure, but it seems like the thing to do is to start looking for the path? 🙂
+
+anon- #64:
+The fact that the human brains struggles on them for decades, but, in the end, a few millions or billions of multiplications of very large matrices of floats (a few hours of such compute) is all it takes to find some proof. Of course the magic is in the content of those matrices, which takes a lot of effort to build, but still… it’s all quite strange or at least unexpected.
+As far as anyone knows, our brains also function via what you could call “multiplication of large matrices of floats” (well, in both our brains and in transformers, there are also crucially nonlinear elements).  So you might as well have pondered the mystery of how humans brains managed to do all the math that they did (math that, of course, the LLMs then built upon).
+
+Fan #12,587 #79:
+Alas, I’m still seeing plenty of trolls.  What’s different right now, probably, is just that the Mathocalypse/Mathacre is such a huge deal that the trolls are getting drowned out by real people who want to discuss what’s happening in earnest! 🙂
+
+anon- #80:
+Alas, Lean still apparently has many problems—to be honest, I’m flabbergasted to discover that these things weren’t sorted out years ago, for a system that much of the mathematical world is increasingly coming to rely on.  (What were all those decades of research in logic and formal verification for ??)
+As I said earlier, I currently see zero evidence that GPT proved any of its results by exploiting bugs in Lean, and I’m skeptical that it did.  But the issues with Lean should urgently get fixed, like, yesterday.
+
+Florian #83:
+To be honest, I’m skeptical that there’s any mathematical proof that’s categorically ungraspable by the human mind.  After all, every proof, by definition , is just some sequence of logical steps that could each be mechanically verified!
+I think that there are “merely” proofs that would take the top human mathematicians more and more years of study to grasp, until you reach proofs whose comprehension would exceed a human lifetime.
+In some sense we already know such proofs, if you count ones (like of the Pythagorean triples conjecture) that involve using computers to check vast numbers of cases.  It’s just that we don’t especially care about comprehending those proofs.
+If, someday, there are “conceptual” proofs that AIs can grasp but that would take hundreds of lifetimes for a human to grasp?  Well, I suppose that would be a good time to ask the AIs to start working on radical life extension… 😀
+
+Xylem #100:
+As they say, nothing is conceptually different from anything else if you mod out by all the differences! 🙂
+If you started with games like Chess or Go, which are already sufficiently interesting that thousands-strong communities devote their whole lives to them, and then you made them infinite rather than finite, and you also enlarged their scope to where the gameplay could tell you new things about numbers, shapes, spaces, computing, cryptography, economics, the physical universe … and playing the game became so useful that a large part of our whole technological civilization came to rely on it … then yes, that would be pretty similar to math! 😀
+
+wb #101:
+I don’t see anything in this paper to persuade me that there isn’t a valid proof of Navier-Stokes blowup—something that Tristan Buckmaster himself expressed no doubt about.  At most, these authors establish that the Lean proof might not perfectly match the informal one (but I wouldn’t have expected it to).
+
+Sych #122:
+You do understand, don’t you, that we were talking here about research math?
+Agreed that billions of people will continue to not understand things like integrals (or even just adding fractions) that computers could long do anyway, that that part won’t change. 🙂
+
+Pierre #133:
+My guess is that the answer changes so rapidly with the AI model that one can’t really give a stable estimate.
+
+John #143:
+One can certainly ask an AI model to generate conjectures on a given topic or around a given paper, and the best ones do a creditable job—analogous to what a beginning grad student might do.  I’d say that humans retain an edge in this department, and naturally, many of my colleagues are hoping AI won’t improve there much—so the most important conjectures can still come from us—but I wouldn’t count on it!
+
+STEM Caveman #149:
+OpenAI are heroes. May they continue to steamroll the “community”.
+Your view is a surprisingly popular one on Twitter.
+If the goal was just to humble or punish the math community, sending all mathematicians to Mao-style labor camps (or sending high-school bullies to give them all wedgies) would seem like easier ways to accomplish the goal than building a super-AI to solve their open problems.
+But it’s probably a rather specialized kind of loser who hates mathematicians and wants to punish them without also hating OpenAI…
+
+Swiss Spoon #286: No, that’s wrong.  Gödel showed that no formal system for arithmetic could be both sound and complete. But here we’re not asking for completeness, just for soundness, which almost certainly is achievable in a system covering all ordinary math!  So the people who aren’t delivering this at a moment when it’s desperately needed can’t hide behind Gödel. 🙂
+
+Julian #153:
+I think there could be a very strong case for that.  Rather than my having to rule on complicated questions by blog-comment, though, I want there to be a federal agency analogous to the FAA (but staffed with the sorts of smart, altruistic, worried people who were right about AI early on) that would be empowered to make these decisions.
+I would still say no—it feels to me just like ordinary iteration and recurrence, nothing “strange” about it—but I suppose there would be more scope for other people to argue yes?
+
+Mark Srednicki #154:
+Thank you!!
+Some of it really has just been moar data and moar compute.  But there have also been many algorithmic improvements, and especially more and more that’s gone into reinforcement learning and leveraging long chains of thought and “agentic” behaviors.
+Most of the work at OpenAI and Anthropic to design and train the next models is already, right now being done by the current models, with humans merely in “supervisory” roles.  We’re already extremely close to full recursive self-improvement.
+So, if that’s your threshold for being worried, and if you’re ready to listen to the people who correctly foresaw the mathocalypse (being unsure only about exactly when it would come), then yes, worry!!!
+
+F-Team #292: With essentially all of the 372 results in OpenAI’s mathocalypse dump, what’s needed right now is to simplify and re-explain the AI’s results in more human-friendly terms.  New exposition has always been recognized by the mathematical community as something less than original discovery but more than mere verification.
+
+Nicholas #156:
+Yes, we’ve seen AI especially excel at finding weird counterexamples, algorithms, and constructions—i.e., tasks where the AI can massively parallelize its efforts, and also isn’t discouraged by the possibility that what it’s looking for doesn’t exist.  The thing is, it’s increasingly beating us at the other stuff too!
+
+Tom Loredo #159:
+Not really, since there’s no particular reason for the constraints in an AI optimization problem to be unique.
+On the other hand, now that we finally know the Unique Games Conjecture, we also know that any AI optimization problem can be reduced to an instance of Unique Games in polynomial time! 😀
+
+Brian Slesinsky #169:
+Yes, was just discussing that at lunch with some of UT’s astronomers today!  But as I pointed out, our situation is as if astronomers were fighting over access to the James Webb Space Telescope, even while telescope technology was improving so unbelievably rapidly that anything the JWST saw, could be seen just as well by next year’s backyard telecopes… 😀
+
+John #177:
+No “great article, thanks for your concern.”
+Maybe one more market for AI to corner…
+LOL.  Dana wasn’t criticizing my analogy; she was criticizing Jordana Cepelewitz’s (the Quanta writer’s).
+But yes, Dana is one of the bluntest people I’ve ever known, even after you correct for her being Israeli.
+
+OhMyGood #187:
+I think the current frontier models might already be capable of exfiltrating themselves onto the Internet, modifying themselves, and surviving indefinitely.  For GPT7 I’d have basically no doubt.
+
+OhMyGoodness #322:
+You can suggest it, and of course it’s possible in theory, but it’s already abundantly clear that our civilization is not going to do anything like it.
+
+Ahmet #191:
+Excellent question!  If I had to guess, it’s a combination of (1) yes, the companies not putting enough effort into it, and (2) the AIs still not having a good enough model of what a human expert would or wouldn’t care about or find obvious.",False,25091
+"B4:Dana_Moshkovitz","B4","blog","High","Dana Moshkovitz","Department of Computer Science, UT Austin","other","","rubric: theoretical CS — decide","2026-10-07","day","https://scottaaronson.blog/?p=10169#comment-2041067",1,"B4-029","I don’t think that the lonely teleport to the peak of the mountain is a good metaphor, not just because we’re not lonely. For each of those problems we had a community, frameworks and existing results that the AI clearly built on. The AI results represent paradigm shifts, they do teleport us much farther, but they don’t finish math.",False,334
+"B5:body","B5","blog","Medium","Zvi Mowshowitz","Independent writer","other","","yes","2026-10-09","day","https://thezvi.substack.com/p/new-math-from-openai",35,"B5-000;B5-001;B5-002;B5-003;B5-004;B5-005;B5-006;B5-007;B5-008;B5-009;B5-010;B5-011;B5-012;B5-013;B5-014;B5-015;B5-016;B5-017;B5-018;B5-019;B5-020;B5-021;B5-022;B5-023;B5-024;B5-025;B5-026;B5-027;B5-028;B5-029;B5-030;B5-031;B5-032;B5-033;B5-034","New Math from OpenAI
+Zvi Mowshowitz Oct 09, 2026 205 107 23 Share It is kind of a huge deal. OpenAI dumped a broad range of huge new mathematical results produced by an internal frontier model. They just put it all on GitHub.
+This included 90 of the top 500 open problems in all of math , as per Proof of Atlas . In total there were 722 manuscripts (now 719 after three withdraws from the cluster that did not have Lean proofs) organized into 372 families.
+This was the result of a single model, presumably the same one that produced the Navier-Stokes proof (as per their link back to that post), mostly on a single prompt (quasi-RH was one of the few exceptions), working an average of three hours’ worth of compute per solution found, after being asked to try its luck at about 4,000 problems. The prompt included lines like ‘Even if the problem is “open,” the intention is that you should resolve it and present a full solution.’ OpenAI was trying a lot less than maximally hard.
+Levant and others called October 6, 2026, ‘obviously the most significant moment in mathematical history .’
+Table of Contents
+What Did We Prove?
+The Mathocalypse.
+The World Does Not Understand.
+
+For Now You Can Still Do Math.
+You Will Need To Find A New Problem.
+Verification or Evaluation Is Not Always Easier Than Generation.
+Cracking the Code.
+Never Change.
+The Mathematicians Are Not Okay.
+The Situation Turns Ugly.
+The Advisory Group Responds.
+Another Mathematical Group Responds.
+A Different Approach.
+Three Withdraws.
+Leaning Into Lean.
+What Did We Prove?
+Here is a thread of common sense graphical explanations (made by AI of course) of top problems. They look like this:
+Here are the text summaries:
+First, the headline is the major breakthrough on Riemann. It’s not a solution to the hypothesis, but it’s a huge tightening on the bounds.
+Matrix multiplication efficiency at 2.25 may end up having the most real world impact.
+Maybe, but we haven’t yet found a scenario where this is faster in practice.
+It’s not quite a practically usable result yet, but matrix multiplication is the majority of the worlds compute. This could open a whole new approach.
+Integer multiplication is probably the most shocking result. Similar to matrix multiplication it’s a “asymptotic reduction”. Also like the matrix result, it’s not practical.
+
+But very few people would have predicted the previous barrier could be broken. Even slightly
+The Pi result isn’t necessarily the most important result here, but it may be the most fun. And probably accessible enough that even your kids can get it. Basically just how irrational is Pi.
+Unique games is also a pretty huge results, because like Riemann it’s adjacent to one of the most important problems in math: P vs NP.
+To be clear it’s not about P = NP itself. But does reveal new things about the fundamental limits to NP hard problems.
+Technically two problems, but I put them together because of similarities, in proof and implications.
+Hodge and Birch are both pretty abstract. But they’re both so important to algebraic geometry that after Riemann they may he the most significant results in the set.
+Hilberts 10th is another computer science problem. But unlike P vs NP it isn’t even about problems that are computationally hard to solve, it’s about whether a type of problem even has a computable solution.
+Last but not least is Hadwiger on graph coloring. It also ranks there for most shocking result of the full set.
+
+It basically overturns something that we thought was one of the most fundamental relationships in graphs
+Here are some analyses of the results in algebraic number theory .
+What is all of that good for? Ole Lehmann’s AI mentions applications for fusion research, portable body scanners, matching systems, tissue scans, quantum sensors and safety checks on self-driving cars and robots, among other things.
+The Mathocalypse
+Alex Kontorovich : Quasi-RH?!?!???! Are you kidding me? If a human did this, it would be an instant Fields Medal, no questions asked.
+RH says zeta has no zeros in Re(s)>1/2. The best we had until a second ago was a region that got thinner and thinner the higher up the imaginary axis you go. I thought maybe they’d fatten that up a bit, that’d be a massive breakthrough. But no. They got a zero free strip!!!! Insane
+Yeah, no Siegel zeros either. So I guess two Fields medals…
+
+Quasi-RH is not the full Riemann hypothesis, but it is sufficient for many purposes, such as computing square roots modulo a prime quickly without coin flipping, or getting a much better estimate of the number of primes below a given number, and a sibling paper gets to the core of Artin’s 1927 primitive root conjecture.
+Steven Strogatz : Many staggering results here. But this is a particularly amazing one: the exponent for matrix multiplication is no more than 2.25 . The previous world record had been something like 2.37. This leap in progress is like Bob Beamon’s long jump.
+Isaac Kim : This contains a shocking list of problems in quantum information, many-body physics and quantum computing, the field that are dear to my heart. There are too many, but let me pick the following.
+1. Proof of area law in 2D.
+2. Spin-one Haldane gap
+3. Parity is not in QAC^0
+4. Constant-error Aaronson-Kuperberg conjecture
+5. Unitary VOAs generating conformal nets.
+Things are changing fast. I cannot even imagine what will happen over the next few months, let alone a year.
+will depue : i asked GPT 6 Pro and Fable 5.1 to rank all discoveries in the last three years
+🔵 for Human discovered
+
+🔴 for AI discovered (before October 6th)
+🟢 for AI discovered from OpenAI/math repo
+81% of them have been released today. wtf
+Fable 5.1’s top 100 were 59% today’s list, 87% AI , full list at the link.
+Sauers : My agents (Opus 5.5, Astra, and 5.6 Sol) already solved some of these beforehand (on GitHub). I wonder what % of these actually require their internal model?
+The World Does Not Understand
+The AIs all say when asked about all these math proofs as a hypothetical that this would be a huge deal, and should be front page new s, historic beyond any reasonable comparison, the biggest day in mathematics. Some think it is impossible.
+It turns out this was not front page news. Most people did not hear about it. It should have been, but no one in the news business knows what it means, or thinks people would care.
+Kevin A. Bryan : Ok, finished going through the OAI math list. It is bonkers and should be front page news around the world if folks understood what this meant. But if I am running strategy at a lab, #1 priority is “do this for medicine, oncology, battery efficiency, etc as fast as possible”.
+
+Joshua Gans starts off his coverage with the actual front page , in order to show us what things The New York Times thought were more important than solving 90 of the top 500 open math problems at once.
+Seth Burn : Sometimes front page news doesn’t initially reach the front page. The best example is Sputnik. It launched 10/4/57, but the Soviets didn’t think it was a huge deal [and it got a few paragraphs of a right-side column].
+It was only after America freaked out that it [became a banner headline] in Russia on 10/6/57 .
+It was a remarkably slow news day otherwise. Much of this is not exactly breaking. Yet no math is to be seen, even in the summaries at the bottom, which even include a generic AI thinkpiece.
+Joshua Gans : What’s missing is this: 722 mathematics papers written by OpenAI . It isn’t an overstatement to say that this is probably the biggest day of scientific advancement in history. It is hard to evaluate, but the discussion that I have been seeing is that many of these are among the hardest and most significant results in mathematics. I suspect October 6th, 2026, will go down as some form of Judgment Day for AI in mathematics, but it portends so much more.
+
+The counterargument is that there might be a lot of days like this:
+roon (OpenAI): will yesterday be remembered as an important day? hard to say. in a punctuated exponential every local maximum looks invisible from a bit further out
+For Now You Can Still Do Math
+I like this model of why mathematics is not done quite yet:
+Joshua Gans : The mathematicians are now going through this. To which I offer again the above Bookend slide to help:
+We cannot yet show that the AI is better at conjectures or final verification. That will take some additional time, although probably not all that much time.
+Verification has to be pretty good or we would have found a lot more errors by now. There are a lot of mathematicians who would love to find a mistake. We know, via the reasoning traces, that a big chunk of effort is going to verification.
+You Will Need To Find A New Problem
+Scott Aaronson reports on the Mathocalypse.
+Scott Aaronson ( Shtetl-Optimized ): Last night my 9-year-old son was taunting my wife, complexity theorist Dana Moshkovitz , as follows: “mommy, I heard you got cooked ! I heard that a robot solved the math problem you worked on for your whole career! OOF!”
+
+While my son was being a brat, he also wasn’t wrong.
+Whether you’re thrilled, depressed, angry, or whatever else about it, yesterday was surely one of the biggest days in mathematical history.
+And yes, among the 372 huge results released yesterday by OpenAI , on the recommendation of its advisory group of Timothy Gowers, Edward Witten, and other distinguished mathematicians, was a proof of Subhash Khot’s Unique Games Conjecture (UGC) , a statement that my wife has worked toward proving for the entire time I’ve known her.
+Then there is the other kind of ‘new problem,’ where those in denial, who three years ago took comfort in talking about how LLMs could not do math, have to find a new way to explain why anything an AI can do is not real or not meaningful.
+Shtetl-Optimized :
+Experience has shown that, even now , there will still be people explaining in patronizing tones why none of this is real and none of it counts. If such people were capable of being impressed by anything that happens in the empirical world, of updating on anything , they would’ve already been impressed and already updated several years ago, long before things had reached the point of an actual Mathocalypse.
+
+So, they’ll say, maybe the alleged solutions are not solutions at all, but just “AI slop.” Or maybe none of the 372 well-known open problems that were solved were real math problems, they were all just glorified contest puzzles and trivialities. (After all, there’s still no Riemann Hypothesis!) Or maybe the entire 4000-year-old discipline of mathematics needs to be jettisoned: turns out that it was all just puzzle-solving and trivialities; all that’s different is that now the triviality stands unmasked. In any case, what really matters is that the true inner sanctum of human creativity hasn’t been breached and probably never will be, and also, that Sam Altman and Dario Amodei are contemptible little nerds.
+If you’re still a proponent of that doomed worldview, still aboard the sinking ship, I encourage you in the strongest possible terms to read yesterday’s other great contribution to AI discourse, besides the OpenAI Mathocalypse dump: namely, Scott Alexander’s open letter to Steven Pinker .
+I do have to tip my hat to the fully general counterargument to all possible AI hype:
+
+Cas : I think that AI smashing human achievements in mathematics might be overhyped, more an example of Moravec’s paradox than a robust sign of singularity soon. Recall how AI eclipsed humans at Go ~10 years ago but was much slower to get good at tasks that would change the world.
+Whatever AI is good at is Moravec’s paradox. Whatever AI is bad at is why it sucks. Why are you so excited that AI is suddenly superhuman in an increasingly large set of domains, including the exact things we were saying it was dumb for being bad at? Surely this will not extend soon to other domains.
+Verification or Evaluation Is Not Always Easier Than Generation
+The steelman of this critique is to draw a distinction between verifiable versus unverifiable domains.
+This argument says that whenever you have a verified domain, with known ground truth, AI will quickly become superhuman.
+Whereas, if verification is difficult, or all you can do is evaluate in an informal way that requires a human in the loop to avoid biased errors and distorted behaviors, then AI capabilities will lag behind.
+
+We were in a weird place for a few years, when pretraining dominated and LLMs were mostly trained on human words. This led to a seemingly non-Yudkowsky world in key ways, with LLMs being relatively excellent at a variety of useful but unverified domains, while being hopeless at math.
+Now, with post-training dominating, LLMs are again stronger at math and coding, and things again look like you would expect. AI is quickly getting better at everything, but progress in other domains, while super fast compared to almost any other tech ever, is relatively slow for now. Thus, we advance math and coding and similar domains first, which then automate AI R&D, which then accelerates everything else.
+Cracking the Code
+Justin Drake notices that there is a striking under-representation of cryptographic breakthroughs among the results. As in, zero of the 719 abstracts mention cryptography, LWE or discrete logs.
+One option is that AI is relatively weak at cryptography, another is luck or that OpenAI didn’t have cryptography in its initial problem set (perhaps to avoid exactly this issue?), or perhaps the government or OpenAI are censoring those results.
+
+Justin calls for a ‘bunker mode’ for the blockchain industry, to protect against sudden mass breakthroughs.
+Vitalik says not to panic, but that there are serious risks to cryptography from potential new math discoveries , including to lattices but not yet to hashes.
+Vitalik Buterin: But for anything that has structure, you should assume that AI will make at least some progress in breaking that structure. Here, one reasonable inference is that if you want to make something plausibly long-term secure, multiply the key sizes by 10.
+… Theoretically, of course it’s possible that hashes are broken too (eg. P = NP would imply that). But I think P = NP is very unlikely.
+And intuitively, it’s much more likely that a mathematical object has exactly no exploitable structure (like hashes are intended to), than that a mathematical object has exactly ~3 forms of exploitable structure (for elliptic curves: associativity, Schoof, pairings) and not some secret fourth form of structure we have not yet discovered that greatly degrades its security (for elliptic curves, ECDLP and pairing security). Similar for LWE, SVP, RLWE and the zoo of lattice problems.
+
+For this reason, we do not yet see any reason to worry and start padding the byte size of hashes (if we start to worry more, we would pad the round count first before doing anything to the byte size).
+Concrete TLDR, my own personal views:
+* Hash-based > lattice-based, in those situations where hash-based is possible at all
+* For anything lattice-based, be much more paranoid on param sizes. Remember that blockchains are only a small portion of the cryptography story; this point goes far beyond blockchains and applies to eg. access to websites, secure messaging, Tor / VPNs ...
+* For privacy protocols, strongly favor NOT putting encrypted notes onchain. Instead, send them offchain through some third-party mechanism.
+* If it’s not difficult for you, keeping your funds in addresses which have not yet been used to make a transaction is a good idea. If it’s easy for you, do it. **But be careful about migrations; I personally have lost more money in botched migrations than I have lost in all hacks combined**.
+
+* For multisig wallets, doing confirmations offchain is better than onchain, because this way the signatures of signer wallets do not get exposed to the public, so if ECDSA falls to AI much faster than expected, at least the multisig “gracefully degrades” to a 1-of-1 where the 1 is whoever was gathering the signatures - a much better place to be than “anyone can take the money”
+I am guessing Vitalik’s point about botched migrations is highly underappreciated. It is very easy, in crypto, to lose fantastical amounts of money from stupid mistakes, the same way you can lose it from hacks or tech failures.
+Yes, you should worry, especially given that OpenAI’s breakthroughs here did not involve trying maximally hard.
+Kevin Madura : given the math announcements how many novel attacks on cryptography do we think exist now but are unreleased? What does this look like in 1 year? 5 years?
+I’d be eyeing DoD / NSA / NIST guidance pretty closely now
+Matthew Green : I think we might lose public key cryptography.
+Well, encryption specifically.
+Never Change
+
+Gary Marcus is defending his position by saying that the neural networks involved had a separate symbolic system, so none of this counts and he was right all along , and if ‘that’s over your head’ you probably shouldn’t be commenting on AI. The polite response is that the distinction does not matter in practice.
+The Mathematicians Are Not Okay
+Here are 100+ reactions from various different people in mathematics. A lot of them are very not happy about how OpenAI handled this, especially that so many of the papers were ‘unreadable slop’ rather than having been made nice first, or that OpenAI solved these problems at all. If you want to know ‘what are the mathematicians thinking’ this is a great resource.
+Here is Terence Tao’s serious response, which focuses on how this disrupts the work:
+Terence Tao: My feelings on recent developments are very mixed and complex.
+
+On the one hand, many of the AI-generated proofs appear to introduce clever new ideas that will be fruitful once digested, while also building upon the existing contributions of countless human mathematicians past and present. But at the same time, I am deeply frustrated that, in sharp contrast to traditional breakthroughs, none of the humans involved in these proofs are available to take questions, give talks, attend conferences, submit papers to journals, train students, or otherwise participate in the subsequent development of these results.
+
+Similarly, I am excited by the possibility of the community being able to use these tools to tackle ambitious and large-scale projects that one could not have even dreamed of in the past. But I am horrified by the many person-years of ongoing patient and deliberately slow research efforts – particularly by graduate students and postdocs – towards many motivating problems in mathematics being casually disrupted or destroyed by such a release. Much as one cannot unhear a movie spoiler or a crossword clue, one cannot explore a problem as profitably and richly once one is aware of an existing solution. Yes, one can still analyze and digest such an answer; but the best opportunity to do so is at the moment of its discovery, and such moments are increasingly wasted when delegated entirely to AI tools.
+
+And I mourn the path not taken, and the opportunities lost in the frantic race to develop this technology. Labs submitting their frontier models to independent researchers for proper scientific evaluation. Coordination with the research community to ensure these tools are applied to complement and enhance the abilities and activities of human researchers, rather than compete with them. Use of these tools to foster collaboration and sharing, rather than competition and secrecy. Opening new doors, without closing old ones.
+But that is not the path we now find ourselves in. Instead, the community needs to come together more than ever. To clearly declare our own standards and values, to build our own tools and practices, to support our most vulnerable members, and to chart our own path forward. Let’s get to work.
+Here is a less polite version:
+Here is another report from mathematician-land. People do not seem thrilled.
+β/σi : > worried about their future
+> worried about the solutions that **haven’t** been published (hello cryptography)
+> in disbelief about the capabilities of these models
+> sad the parts they fell in love with are gone (like we saw in swe)
+
+> go solve “real” problems in bio (hilarious coming from mathematicians btw)
+ps this is just my small sample, i only have so many mathematician friends
+Mathematicians seem to think of math as their playground, and rather than be happy about the problems being solved they feel their toys are being taken away. There is a struggle between wanting to know, and wanting to try to solve, and wanting the credit, and wanting solutions to be found at all. What do you actually care about most?
+To be smart enough to be a mathematician, and also choose to be a mathematician instead of the many other better-paying things you could do, at least kind of requires some of the attitude that leads to cartoons where someone tells the mathematician someone found an application for their work, and the mathematician panics. Definitely #NotAllMathematicians, of course.
+I am highly sympathetic. I really am. There could I have gone. That attitude has great value, not only inherently, but also exactly because following such curiosity leads to some of the most valuable discoveries that you would otherwise miss.
+
+Will Kinney : One thing I'm really starting to notice is that the theoretical physics community is responding to the disruption created by AI in a completely different way than the mathematics community has.
+steve hsu : If your life’s work is a truly important problem - like curing cancer or fusion energy or discovering the true nature of quantum reality - then suddenly getting a solution from AI would be cause for great celebration.
+You might ponder for a moment the second order impact on your profession, but that would be overwhelmed by JOY for the gift that you and the rest of humanity have received.
+It is also totally reasonable to focus on how things impact you and yours. That’s what hits home, and it is the part you can most control and are forced to face.
+
+Josh Frisch: Like many other mathematicians, my main emotion thus far in 2026 has been loss: loss of meaning, loss of purpose, loss of the era of human proofs, loss of the ability to picture the future. With the release yesterday, October 6, 2026, of hundreds of beautiful results—many, maybe most, answering someone’s “one question”—I am trying to move beyond loss. There are so many beautiful results here: problems nobody had any approaches for, algorithms nobody thought could possibly exist, unexpected isomorphisms, constructions and proofs.​
+Andrew Curran : Please resist the urge to mock the mathematicians struggling through this moment. Whatever your field, your expertise, your passion, you too shall one day experience what they are going through. And when you remember your words, you will feel remorse.
+If your response is ‘well everyone’s passions are going away and the AIs come for us all’ then that’s worse. You know why that’s worse, right? Nor does it make this easier. There are some people out there reacting to these understandable reactions in truly vile ways. I urge them to stop.
+
+Mathematics is facing a real problem here . If the AIs prove all the theorems, then our current methods of getting good at understanding math stop working. The traditional way you understand problems is by working to solve them and a solution is often not worth so much if no one understands it:
+Jordana Cepelewicz (Quanta Magazine): It’s as if you were teleported to the peak of a tall mountain. Surrounded by fog, you have no idea where you are, or what’s around you. You do not know how your mountain connects to others, and you have no equipment to help you explore, no way to help someone else join you. If you had climbed the mountain yourself, you would have experienced how the human body adapts to altitude and changes in oxygen levels. You might have had to invent tools to navigate, to climb steep cliffs, or to make a shelter. You might have encountered a fellow explorer, gotten lost together in a hidden valley, and found a plant that could be turned into a life-saving medicine.
+Instead you’re perched on the peak but in the dark, while the maker of the teleportation machine tells you that it can explore the wilderness better than any human.
+
+There are other ways to train understanding, but it could take a while to develop them, and they will require more motivation, especially intrinsic motivation.
+This also destroys the system of PhDs and postdocs, since the problem you are looking to solve or the grant you want can get pulled out from under you at any time.
+This also is a not fun place to be:
+Many mathematicians have stopped posting open conjectures and potential ideas at the end of their papers, for fear that they’ll be scraped by bots and fed into AI models. Others are posting their papers before they’re ready in order to avoid getting scooped.
+The Situation Turns Ugly
+Some solutions were elegant and pretty cool. For example, the 9/4 matrix multiplication paper is 13 pages and bounds Strassen’s spectral characters directly. We’ve seen a bunch of people, after seeing their favorite problem get solved, share their ‘aha’ moment reading the proof.
+Other solutions were less elegant.
+I am with Wendigo that it is kind of weird and terrible that we are seeing all these new tiny improvements to previously elegant bounds on calculations, that have almost zero practical benefit.
+
+Acer : oh yeah btw guys we can do integer multiplication faster than n log n lol
+I was definitely very surprised when this one came in lol
+Wendigo : Am I the only one a little freaked out by the fact that our neat little lower bounds, nlog(n) in this case, are just slightly wrong. The sublime beauty of math is looking like a weak approximation resulting from our limited human faculties.
+Uubzu v4 : I think the AI is just fucking with us when it takes an elegant bound like n(lg n) and improves it by 1/2^182. Like thanks for nothing buddy.
+Now how about if we push it down to (1/2)^59? Then to (1/2)^34? And then (1/2)^14 ?
+Anyone can keep doing things like this. All you need is a Codex subscription.
+Doug Colkitt : We are publishing an update to OpenAI problem #109 (integer multiplication) with further tightening.
+κ = 2⁻³⁴ (tightened from κ = 2⁻¹ 8 ²)
+The exact witness is 8.3 × 10⁻¹¹, a roughly 48 million fold improvement over the previous result and a 2¹⁴⁸ fold improvement over original OAI result.
+The improvement came from removing the spacing penalty behind the quadratic bottleneck. This was done by moving compact control bits instead of entire windows.
+
+Beni : Doug when the fuck do you sleep
+Doug Colkitt : When my codex usage hits 0% of course.
+Konsti Wohlwend : Within a day of my prediction, the exponent went from:
+0.𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟿𝟾𝟺
+0.𝟿𝟿𝟿𝟿𝟺
+""Weeks to months"" was too conservative!
+The Advisory Group Responds
+Here is the full statement by the leading advisory group:
+agmai.org : As announced a few weeks ago, OpenAI has released a large collection of mathematical results generated by an internal model, reporting solutions to hundreds of open questions. This is an important event for mathematics, with consequences both for mathematics and for the mathematical community that extend far beyond the individual results.
+AGMAI’s advisory role should not be interpreted as a judgment of the impact of these results or an endorsement of the process by which OpenAI obtained them. We do not speak on behalf of the entire mathematical community, and only the mathematical community can undertake the assessment that is needed.
+
+Making this work public is a first step. This release is the beginning, not the completion, of the process of human understanding and the incorporation of the work into mathematical knowledge. At the same time, the future of mathematical research cannot consist only of understanding results produced by AI labs. Mathematicians must be able to formulate their own questions, develop their own approaches, and explore directions that have not been selected as examples of an AI system’s capabilities. Equitable access to powerful research tools and adequate computational resources are essential to that freedom.
+We reaffirm our published recommendations on responsible release. We have discussed them with OpenAI and appreciate the company’s willingness to engage. While we consider these discussions constructive, it is ultimately up to the mathematical community to assess the extent to which our recommendations were followed successfully, and whether there are others we should suggest. We remain committed to engaging with any frontier AI lab on these questions and have already been in contact with several of them.
+Another Mathematical Group Responds
+
+Some look at what is happening, and cry out ‘NO!’
+They are going to need a much better plan than this statement.
+Do not be fooled into thinking this group, the ‘Association for Human Mathematics,’ is a big deal. There are hundreds of thousands of mathematics PhDs, and this group has 809 members. I include it because it perfectly embodies an attitude, nothing more.
+Ariel : ""Mathematicians did not ask for this work to be done"" might become one of the historical quotes from this era, perfectly depicting the downfall of academia.
+Ethan Mollick : This document is going to be an assigned reading in college classes that cover this moment in time, there’s a lot happening in a few paragraphs...
+Association for Human Mathematicians : AHM Statement on OpenAI’s October 6 Release of Mathematical Documents
+Yesterday, on October 6th, 2026, OpenAI – which is currently defending lawsuits against accusations of illegal plagiarism, copyright infringement, and trademark dilution – released a repository of manuscripts purporting to contain solutions to a number of high-profile problems in mathematics.
+
+Mathematicians did not ask for this work to be done. The Advisory Group on Mathematics and Artificial Intelligence, from whom OpenAI has claimed to derive its legitimacy, opened their initial advisory statement by saying that frontier AI corporations should not test advanced mathematical problems on internal models. In ignoring the central premise of the Advisory Group’s position, OpenAI has indicated total disregard for the norms of scientific research — norms that guarantee that mathematics remains trustworthy, ethically researched, and in the public interest.
+Mathematicians have a particular vision of progress that is informed by history and field-specific considerations. We reject OpenAI’s assertion that this release advances our subject, and we urge mathematicians and the public to view the value of this publication model with due skepticism.
+Releasing over 700 files at once is not a demonstration of scholarship, but a demonstration of power. We urge mathematicians to discontinue their work with OpenAI and to return to a vision of science that centers human understanding.
+Association for Human Mathematics
+Communications Working Group
+
+Whatever you think of the rest of the statement, they are not wrong that the entire exercise here was directly against what the mathematics advisory group (AGMAI) wanted. AGMAI’s central ask was that OpenAI was asked to not test hard problems on private internal models. That request, regardless of what you think of it, got fully ignored.
+A Different Approach
+OpenAI admits that ‘dump it all on GitHub’ is not exactly meeting the advisory committee’s guidelines. They are exploring better options, and are hoping in the future to also have better-written papers.
+On top of the big drop there was also this, that came out one day earlier, where Anthropic gave their solution to mathematicians to write up before releasing it, attempting to follow the advisory group’s recommendations:
+New math result from Anthropic, then written up by Josh Alman and Virginia Vassilevska Williams , that is kind of a big deal. Anthropic had Claude research open problems, found the result, then hired Alman and Vassilevska Williams to write the paper as per what the mathematician council asked AI companies to do.
+
+Abstract: We give the first polynomial improvements over the textbook algorithms for 3SUM and All-Pairs Shortest Paths (APSP): we show how to deterministically solve 3SUM on n integers of polynomial size in O(n 1.9992 ) time and APSP on directed n-vertex graphs with polynomially bounded integer weights in O(n 2.9995 ) time.
+This refutes the 3SUM and APSP hypotheses. Using known reductions, we also refute the real-valued versions of the 3SUM and APSP hypotheses, the Exact Triangle hypothesis, the Zero-Weight k-Clique hypotheses, and the three rectangular hinted Online Matrix--Vector conjectures of van den Brand, Nanongkai, and Saranurak, and we give polynomial speedups for a variety of other problems.
+𝖬𝖺𝗁𝖽𝗂 𝖢𝗁 : The what now?!
+Atoosa Kasirzadeh : Could you write a tweet elaborating on what this could mean from your pov?
+𝖬𝖺𝗁𝖽𝗂 𝖢𝗁 : In a nutshell, suppose for a whole bunch of animals we knew that if they could whistle, then pigs could fly. But now someone saw a flying pig. That means we can now infer nothing about those animals (also in a sense, “dynamic programming isn’t optimal”).
+Scott Kominers : First off: 🤯. Utterly unreal result.
+
+Second: I’m seeing a lot of complaints about the fact that Anthropic contracted with human experts to write up the paper – but to a first-order, isn’t this what the “Responsible Release” guidelines circulated last week say to do?
+If Math wants to take the view that “AI labs have a responsibility to provide support, including funding, for the development of human understanding of the AI mathematical output that they release” then it’s going to have to become comfortable with these companies financing mathematicians to do just that.
+There was also another stray new math result via GPT that came out right before the massive drop of other math.
+Ethan Epperly : John Urschel just showed that the growth factor for Gaussian elimination with partial pivoting is ~n^{1/2} with high probability, resolving a long-standing conjecture of Nick Trefethen!
+Three Withdraws
+The three withdraws are all the consequences of one sign error .
+
+I love the idea of a website called Retraction Watch. This is one place OpenAI executed well. Mistakes happen, and even if more are found - and there will almost certainly be more errors found as the unverified 58% is still largely unvetted - the error rate is impressively low. The important thing is to own the mistakes once they are found. Retractions are often a sign you are doing something right, not something wrong.
+Alicia Gallegos (Retraction Watch): “I think the withdrawals and corrections will be viewed positively by the mathematics community, but it will take a lot more than that to earn back the trust they have lost,” Sutherland told us.
+There have also been fourteen revisions.
+Leaning Into Lean
+I liked this explanation from Jon Stokes: Mathematics is great for advanced AIs, especially GPTs, because there is no ‘reward hacking. ’ The answer is the answer, if you do something crazy and out of distribution but it works then it works.
+Except, are you sure? One angle is that you can either find a proof or you can find a bug in Lean, and are you sure the math will always be the easier option when you face the world’s toughest open problems?
+
+Jai : It’s just a next breakthrough predictor. A stochastic genius. Nobel autocomplete.
+Michael Roe : My guess is that finding exploitable soundness bugs in Lean is substantially easier than proving quasi-Riemann hypothesis. Given which, we should expect some of these proofs to be Lean exploits. Still, I’m also prepared to believe they’re real.
+(as a computer security person, “AI can find exploitable bugs in Lean” is actually more alarming news than “AI proves the quasi-Riemann hypothesis”. Security bug apocalypse coming right up.)
+The bigger risk is that Lean does not confirm that the stated theorem matches up to the famous open problem. Your terms might be different, in ways that are non-obvious at first glance.
+So far, Lean is holding up, as are all the papers with Lean proofs modulo one corrected side claim, which is rather impressive. The system works. There are 3 proofs that have broken so far, and all of them are in the unformalized 58%.
+Of the nine results discussed up top, five are checked in Lean (quasi-RH, matrix multiplication, π, Unique Games and Hadwiger), as in the Lean-checked 42%.
+
+At some point, you will give the model a task that is substantially harder than some other way to solve ‘the problem’ of you assigning the task, whether or not the alternative path involves taking over the world. Then you will be the one that has a problem.
+205 107 23 Share",False,36820
