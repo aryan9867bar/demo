@@ -266,7 +266,7 @@ _Explain how you built the evaluation set and what the numbers show._
 | Name          | Role                          | GitHub              |
 |---------------|-------------------------------|---------------------|
 | Aryan Baranwal  | AI/ML Engineer – RAG & Agents | _@username_         |
-| _<Member 2>_  | Backend Engineer – API        | _@username_         |
+| Harsh Varshney  | Backend Engineer – API        | _@username_         |
 | _<Member 3>_  | Frontend / UX                 | _@username_         |
 | _<Member 4>_  | Data & Evaluation             | _@username_         |
 
